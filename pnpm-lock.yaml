@@ -201,19 +201,19 @@ importers:
     devDependencies:
       '@ember-data/json-api':
         specifier: 5.3.13
-        version: 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
       '@ember-data/legacy-compat':
         specifier: 5.3.13
-        version: 5.3.13(52babe966ffe67e2c45959f865265f72)
+        version: 5.3.13(949d21b954575686197130425b9272f7)
       '@ember-data/model':
         specifier: 5.3.13
-        version: 5.3.13(760107974aa9cf14b1848e89d986edd3)
+        version: 5.3.13(9a061fd742b105a6497a3c3cf04d4ba3)
       '@ember-data/request':
         specifier: 5.3.13
         version: 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
       '@ember-data/store':
         specifier: 5.3.13
-        version: 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
+        version: 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
       '@glimmer/component':
         specifier: 2.2.1
         version: 2.2.1
@@ -222,7 +222,7 @@ importers:
         version: 0.97.0
       '@glint/ember-tsc':
         specifier: 1.14.3
-        version: 1.14.3(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
+        version: 1.14.3(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@glint/template':
         specifier: 1.11.1
         version: 1.11.1
@@ -234,10 +234,10 @@ importers:
         version: 5.3.0(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)
       ember-data:
         specifier: 5.3.13
-        version: 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
       ember-source:
-        specifier: 6.12.1
-        version: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+        specifier: 7.4.2
+        version: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
 
   samples/react:
     devDependencies:
@@ -2012,10 +2012,6 @@ packages:
     resolution: {integrity: sha512-ng4eIhPYiXqMw6SyGoxPHR3YAwEd2lr9FgBI1CyTbspl4txZovOsmzFkMkGAlu88xyvYXJqHiM2crfLa65T1BQ==}
     engines: {node: 10.* || >= 12.*}
 
-  broccoli-merge-trees@4.2.0:
-    resolution: {integrity: sha512-nTrQe5AQtCrW4enLRvbD/vTLHqyW2tz+vsLXQe4IEaUhepuMGVKJJr+I8n34Vu6fPjmPLwTjzNC8izMIDMtHPw==}
-    engines: {node: 10.* || >= 12.*}
-
   broccoli-node-api@1.7.0:
     resolution: {integrity: sha512-QIqLSVJWJUVOhclmkmypJJH9u9s/aWH4+FH6Q6Ju5l+Io4dtwqdPUNmDfw40o6sxhbZHhqGujDJuHTML1wG8Yw==}
 
@@ -2072,10 +2068,6 @@ packages:
     resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
     engines: {node: '>= 0.4'}
 
-  can-symlink@1.0.0:
-    resolution: {integrity: sha512-RbsNrFyhwkx+6psk/0fK/Q9orOUr9VMxohGd8vTa4djf4TGLfblBgUfqZChrZuW0Q+mz2eBPFLusw9Jfukzmhg==}
-    hasBin: true
-
   caniuse-lite@1.0.30001829:
     resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
@@ -2105,9 +2097,6 @@ packages:
   chokidar@5.0.0:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
-
-  clean-up-path@1.0.0:
-    resolution: {integrity: sha512-PHGlEF0Z6976qQyN6gM7kKH6EH0RdfZcc8V+QhFe36eRxV0SMH5OUBZG7Bxa9YcreNzyNbK63cGiZxdSZgosRw==}
 
   clone@2.1.2:
     resolution: {integrity: sha512-3Pe/CF1Nn94hyhIYpjtiLhdCoEoz0DqQ+988E9gmeEdQZlojxnOb74wctFyuwWQHzqyf9X7C7MG8juUpqBJT8w==}
@@ -2248,9 +2237,6 @@ packages:
   ember-cli-get-component-path-option@1.0.0:
     resolution: {integrity: sha512-k47TDwcJ2zPideBCZE8sCiShSxQSpebY2BHcX2DdipMmBox5gsfyVrbKJWIHeSTTKyEUgmBIvQkqTOozEziCZA==}
 
-  ember-cli-is-package-missing@1.0.0:
-    resolution: {integrity: sha512-9hEoZj6Au5onlSDdcoBqYEPT8ehlYntZPxH8pBKV0GO7LNel88otSAQsCfXvbi2eKE+MaSeLG/gNaCI5UdWm9g==}
-
   ember-cli-normalize-entity-name@1.0.0:
     resolution: {integrity: sha512-rF4P1rW2P1gVX1ynZYPmuIf7TnAFDiJmIUFI1Xz16VYykUAyiOCme0Y22LeZq8rTzwBMiwBwoE3RO4GYWehXZA==}
 
@@ -2305,8 +2291,8 @@ packages:
     resolution: {integrity: sha512-89oVHVJwmLDvGvAUWgS87KpBoRhy3aZ6U0Ql6HOmU4TrPkyaa8pM0W81wj9cIwjYprcQtN9EwzZMHnq46+oUyw==}
     engines: {node: 8.* || 10.* || >= 12}
 
-  ember-source@6.12.1:
-    resolution: {integrity: sha512-ieVPMsnLF5165QT+awrc3pnzqF2RH/pLStevXwibaDY0YevgvVMHYl4ymEAdM2rX2sFbuIj44u4JCjviQgVF2Q==}
+  ember-source@7.4.2:
+    resolution: {integrity: sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
@@ -2510,10 +2496,6 @@ packages:
   fs-tree-diff@2.0.1:
     resolution: {integrity: sha512-x+CfAZ/lJHQqwlD64pYM5QxWjzWhSjroaVsr8PW831zOApL55qPibed0c+xebaLWVr2BnHFoHdrwOv8pzt8R5A==}
     engines: {node: 6.* || 8.* || >= 10.*}
-
-  fs-updater@1.0.4:
-    resolution: {integrity: sha512-0pJX4mJF/qLsNEwTct8CdnnRdagfb+LmjRPJ8sO+nCnAZLW0cTmz4rTgU25n+RvTuWSITiLKrGVJceJPBIPlKg==}
-    engines: {node: '>=6.0.0'}
 
   fs.realpath@1.0.0:
     resolution: {integrity: sha512-OO0pH2lK6a0hZnAdau5ItzHPI6pUlvI7jMVnxUQRtw4owF2wk8lOSabtGDCTP4Ggrg2MbGnWO9X8K1t4+fGMDw==}
@@ -3062,9 +3044,6 @@ packages:
   mdast-util-to-string@4.0.0:
     resolution: {integrity: sha512-0H44vDimn51F0YwvxSJSm0eCDOJTRlmN0R1yBh4HLj9wiV1Dn0QoXGbvFAWj2hSItVTlCmBF1hqKlIyUBVFLPg==}
 
-  merge-trees@2.0.0:
-    resolution: {integrity: sha512-5xBbmqYBalWqmhYm51XlohhkmVOua3VAUrrWh8t9iOkaLpS6ifqm/UVuUjQCeDVJ9Vx3g2l6ihfkbLSTeKsHbw==}
-
   micromark-core-commonmark@2.0.4:
     resolution: {integrity: sha512-wxEeE8v8XVvOrxn1TZj74qYhAtTQsSqufHVS3uNVyT1MupXxhyaHk8/9xDNPh9BmL77QNDgWTkZ3RsYHB2ry7w==}
 
@@ -3261,10 +3240,6 @@ packages:
   optionator@0.9.4:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
     engines: {node: '>= 0.8.0'}
-
-  os-tmpdir@1.0.2:
-    resolution: {integrity: sha512-D2FR03Vir7FIu45XBY20mTb+/ZSWB00sjU9jdQXt83gDrI4Ztz5Fs7/yy74g2N5SVQY4xY1qDr4rNddwYRVX0g==}
-    engines: {node: '>=0.10.0'}
 
   own-keys@1.0.2:
     resolution: {integrity: sha512-19YVAg7T+WTrxggPukVq7DjTv6+PJ867TmhCvBsYwmbFCsZd344rq2Ld1p0wo8f8Qrrhgp82c6FJRqdXWtSEhg==}
@@ -3540,13 +3515,6 @@ packages:
   route-recognizer@0.3.4:
     resolution: {integrity: sha512-2+MhsfPhvauN1O8KaXpXAOfR/fwe8dnUXVM+xw7yt40lJRfPVQxV6yryZm0cgRvAj5fMF/mdRZbL2ptwbs5i2g==}
 
-  router_js@8.0.6:
-    resolution: {integrity: sha512-AjGxRDIpTGoAG8admFmvP/cxn1AlwwuosCclMU4R5oGHGt7ER0XtB3l9O04ToBDdPe4ivM/YcLopgBEpJssJ/Q==}
-    engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
-    peerDependencies:
-      route-recognizer: ^0.3.4
-      rsvp: ^4.8.5
-
   rsvp@3.2.1:
     resolution: {integrity: sha512-Rf4YVNYpKjZ6ASAmibcwTNciQ5Co5Ztq6iZPEykHpkoflnD/K5ryE/rHehFsTm4NJj8nKDhbi3eKBWGogmNnkg==}
 
@@ -3736,10 +3704,6 @@ packages:
   tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
-
-  tmp@0.0.28:
-    resolution: {integrity: sha512-c2mmfiBmND6SOVxzogm1oda0OJ1HZVIk/5n26N59dDTh80MUeavpiCls4PGAdkX1PFkKokLpcf7prSjCeXLsJg==}
-    engines: {node: '>=0.4.0'}
 
   tree-sync@1.4.0:
     resolution: {integrity: sha512-YvYllqh3qrR5TAYZZTXdspnIhlKAYezPYw11ntmweoceu4VK+keN356phHRIIo1d+RDmLpHZrUlmxga2gc9kSQ==}
@@ -4910,11 +4874,11 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@ember-data/adapter@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(52babe966ffe67e2c45959f865265f72))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@ember-data/adapter@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(949d21b954575686197130425b9272f7))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@ember-data/legacy-compat': 5.3.13(52babe966ffe67e2c45959f865265f72)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
+      '@ember-data/legacy-compat': 5.3.13(949d21b954575686197130425b9272f7)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
       '@ember/edition-utils': 1.2.0
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
@@ -4922,44 +4886,44 @@ snapshots:
       ember-cli-path-utils: 1.0.0
       ember-cli-string-utils: 1.1.0
       ember-cli-test-info: 1.0.0
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
       - supports-color
 
-  '@ember-data/debug@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/model@5.3.13(760107974aa9cf14b1848e89d986edd3))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@ember-data/debug@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/model@5.3.13(9a061fd742b105a6497a3c3cf04d4ba3))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@ember-data/model': 5.3.13(760107974aa9cf14b1848e89d986edd3)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
+      '@ember-data/model': 5.3.13(9a061fd742b105a6497a3c3cf04d4ba3)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
       '@ember/edition-utils': 1.2.0
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
       - supports-color
 
-  '@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
       - supports-color
 
-  '@ember-data/json-api@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@ember-data/json-api@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
+      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
@@ -4970,52 +4934,52 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  '@ember-data/legacy-compat@5.3.13(52babe966ffe67e2c45959f865265f72)':
+  '@ember-data/legacy-compat@5.3.13(949d21b954575686197130425b9272f7)':
     dependencies:
       '@ember-data/request': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
       '@ember/test-waiters': 4.1.2
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     optionalDependencies:
-      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/json-api': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/json-api': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
       - supports-color
 
-  '@ember-data/model@5.3.13(760107974aa9cf14b1848e89d986edd3)':
+  '@ember-data/model@5.3.13(9a061fd742b105a6497a3c3cf04d4ba3)':
     dependencies:
-      '@ember-data/legacy-compat': 5.3.13(52babe966ffe67e2c45959f865265f72)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
-      '@ember-data/tracking': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/legacy-compat': 5.3.13(949d21b954575686197130425b9272f7)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
+      '@ember-data/tracking': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
       '@ember/edition-utils': 1.2.0
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       ember-cli-string-utils: 1.1.0
       ember-cli-test-info: 1.0.0
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
       inflection: 3.0.2
     optionalDependencies:
-      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/json-api': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/json-api': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
       - supports-color
 
-  '@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
@@ -5034,11 +4998,11 @@ snapshots:
 
   '@ember-data/rfc395-data@0.0.4': {}
 
-  '@ember-data/serializer@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(52babe966ffe67e2c45959f865265f72))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@ember-data/serializer@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(949d21b954575686197130425b9272f7))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@ember-data/legacy-compat': 5.3.13(52babe966ffe67e2c45959f865265f72)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
+      '@ember-data/legacy-compat': 5.3.13(949d21b954575686197130425b9272f7)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
       '@ember/edition-utils': 1.2.0
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
@@ -5046,32 +5010,32 @@ snapshots:
       ember-cli-path-utils: 1.0.0
       ember-cli-string-utils: 1.1.0
       ember-cli-test-info: 1.0.0
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
       - supports-color
 
-  '@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd)':
+  '@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)':
     dependencies:
       '@ember-data/request': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/tracking': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/tracking': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
       - supports-color
 
-  '@ember-data/tracking@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@ember-data/tracking@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
@@ -5195,7 +5159,7 @@ snapshots:
     dependencies:
       simple-html-tokenizer: 1.0.0
 
-  '@glint/ember-tsc@1.14.3(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
+  '@glint/ember-tsc@1.14.3(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
       '@glimmer/syntax': 0.97.0
       '@glint/template': 1.11.1
@@ -5216,7 +5180,7 @@ snapshots:
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -6094,13 +6058,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  broccoli-merge-trees@4.2.0(supports-color@7.2.0):
-    dependencies:
-      broccoli-plugin: 4.0.7(supports-color@7.2.0)
-      merge-trees: 2.0.0(supports-color@7.2.0)
-    transitivePeerDependencies:
-      - supports-color
-
   broccoli-node-api@1.7.0: {}
 
   broccoli-node-info@2.2.0: {}
@@ -6214,10 +6171,6 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       get-intrinsic: 1.3.0
 
-  can-symlink@1.0.0:
-    dependencies:
-      tmp: 0.0.28
-
   caniuse-lite@1.0.30001829: {}
 
   ccount@2.0.1: {}
@@ -6240,8 +6193,6 @@ snapshots:
   chokidar@5.0.0:
     dependencies:
       readdirp: 5.1.1
-
-  clean-up-path@1.0.0: {}
 
   clone@2.1.2: {}
 
@@ -6399,8 +6350,6 @@ snapshots:
 
   ember-cli-get-component-path-option@1.0.0: {}
 
-  ember-cli-is-package-missing@1.0.0: {}
-
   ember-cli-normalize-entity-name@1.0.0(supports-color@7.2.0):
     dependencies:
       silent-error: 1.1.1(supports-color@7.2.0)
@@ -6442,24 +6391,24 @@ snapshots:
     transitivePeerDependencies:
       - '@babel/core'
 
-  ember-data@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0):
+  ember-data@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
-      '@ember-data/adapter': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(52babe966ffe67e2c45959f865265f72))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/debug': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/model@5.3.13(760107974aa9cf14b1848e89d986edd3))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/json-api': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/legacy-compat': 5.3.13(52babe966ffe67e2c45959f865265f72)
-      '@ember-data/model': 5.3.13(760107974aa9cf14b1848e89d986edd3)
+      '@ember-data/adapter': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(949d21b954575686197130425b9272f7))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/debug': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/model@5.3.13(9a061fd742b105a6497a3c3cf04d4ba3))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/graph': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/json-api': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/graph@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/legacy-compat': 5.3.13(949d21b954575686197130425b9272f7)
+      '@ember-data/model': 5.3.13(9a061fd742b105a6497a3c3cf04d4ba3)
       '@ember-data/request': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/serializer': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(52babe966ffe67e2c45959f865265f72))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(adfae530a35300a01f8ef2bd23d55ddd))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
-      '@ember-data/store': 5.3.13(adfae530a35300a01f8ef2bd23d55ddd)
-      '@ember-data/tracking': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/request-utils': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/serializer': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember-data/legacy-compat@5.3.13(949d21b954575686197130425b9272f7))(@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0))(@ember-data/store@5.3.13(bb2fe424a39cfffa4ce412fb0a321b61))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      '@ember-data/store': 5.3.13(bb2fe424a39cfffa4ce412fb0a321b61)
+      '@ember-data/tracking': 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0))(supports-color@7.2.0)
       '@ember/edition-utils': 1.2.0
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/core-types': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
-      ember-source: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0)
     optionalDependencies:
       '@ember/test-waiters': 4.1.2
     transitivePeerDependencies:
@@ -6486,35 +6435,27 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0):
+  ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@7.2.0):
     dependencies:
       '@babel/core': 7.29.16(supports-color@7.2.0)
-      '@ember/edition-utils': 1.2.0
       '@embroider/addon-shim': 1.11.0
       '@glimmer/component': 2.2.1
       '@simple-dom/interface': 1.4.0
       backburner.js: 2.8.0
       broccoli-file-creator: 2.1.1
-      broccoli-funnel: 3.0.8(supports-color@7.2.0)
-      broccoli-merge-trees: 4.2.0(supports-color@7.2.0)
       chalk: 4.1.2
-      ember-cli-babel: 8.3.2(@babel/core@7.29.16(supports-color@7.2.0))(supports-color@7.2.0)
       ember-cli-get-component-path-option: 1.0.0
-      ember-cli-is-package-missing: 1.0.0
       ember-cli-normalize-entity-name: 1.0.0(supports-color@7.2.0)
       ember-cli-path-utils: 1.0.0
       ember-cli-string-utils: 1.1.0
       ember-cli-typescript-blueprint-polyfill: 0.1.0(supports-color@7.2.0)
-      ember-cli-version-checker: 5.1.2(supports-color@7.2.0)
       ember-router-generator: 2.0.0(supports-color@7.2.0)
       inflection: 2.0.1
       route-recognizer: 0.3.4
-      router_js: 8.0.6(route-recognizer@0.3.4)(rsvp@4.8.5)
       semver: 7.8.6
       silent-error: 1.1.1(supports-color@7.2.0)
       simple-html-tokenizer: 0.5.11
     transitivePeerDependencies:
-      - rsvp
       - supports-color
 
   emoji-regex@8.0.0: {}
@@ -6820,16 +6761,6 @@ snapshots:
       object-assign: 4.1.1
       path-posix: 1.0.0
       symlink-or-copy: 1.3.1
-    transitivePeerDependencies:
-      - supports-color
-
-  fs-updater@1.0.4(supports-color@7.2.0):
-    dependencies:
-      can-symlink: 1.0.0
-      clean-up-path: 1.0.0
-      heimdalljs: 0.2.6
-      heimdalljs-logger: 0.1.10(supports-color@7.2.0)
-      rimraf: 2.7.1
     transitivePeerDependencies:
       - supports-color
 
@@ -7479,13 +7410,6 @@ snapshots:
     dependencies:
       '@types/mdast': 4.0.4
 
-  merge-trees@2.0.0(supports-color@7.2.0):
-    dependencies:
-      fs-updater: 1.0.4(supports-color@7.2.0)
-      heimdalljs: 0.2.6
-    transitivePeerDependencies:
-      - supports-color
-
   micromark-core-commonmark@2.0.4:
     dependencies:
       decode-named-character-reference: 1.3.0
@@ -7798,8 +7722,6 @@ snapshots:
       prelude-ls: 1.2.1
       type-check: 0.4.0
       word-wrap: 1.2.5
-
-  os-tmpdir@1.0.2: {}
 
   own-keys@1.0.2:
     dependencies:
@@ -8141,12 +8063,6 @@ snapshots:
 
   route-recognizer@0.3.4: {}
 
-  router_js@8.0.6(route-recognizer@0.3.4)(rsvp@4.8.5):
-    dependencies:
-      '@glimmer/env': 0.1.7
-      route-recognizer: 0.3.4
-      rsvp: 4.8.5
-
   rsvp@3.2.1: {}
 
   rsvp@3.6.2: {}
@@ -8363,10 +8279,6 @@ snapshots:
     dependencies:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
-
-  tmp@0.0.28:
-    dependencies:
-      os-tmpdir: 1.0.2
 
   tree-sync@1.4.0(supports-color@7.2.0):
     dependencies:
