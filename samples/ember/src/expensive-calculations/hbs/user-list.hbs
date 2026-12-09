@@ -1,0 +1,6 @@
+<ul>
+  {{#each this.shown as |user|}}<li>{{user}}</li>{{/each}}
+</ul>
+<button type="button" {{on "click" this.toggle}}>
+  {{if this.expanded "Show fewer" "Show all"}}
+</button>

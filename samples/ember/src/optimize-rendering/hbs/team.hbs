@@ -1,0 +1,5 @@
+<ul>
+  {{#each this.users key="id" as |user|}}
+    <TeamRow @id={{user.id}} @name={{user.name}} @onRemove={{this.remove}} />
+  {{/each}}
+</ul>

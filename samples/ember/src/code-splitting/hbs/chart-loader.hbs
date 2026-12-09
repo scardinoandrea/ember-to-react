@@ -1,0 +1,3 @@
+<button type="button" {{on "click" this.show}}>Show chart</button>
+{{#if this.loading}}<p>Loading chart...</p>{{/if}}
+{{#if this.Chart}}<this.Chart />{{/if}}

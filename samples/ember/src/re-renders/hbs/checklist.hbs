@@ -1,0 +1,6 @@
+<button type="button" {{on "click" this.reverse}}>Reverse</button>
+<ul>
+  {{#each this.items key="@identity" as |item|}}
+    <li><label><input type="checkbox" /> {{item}}</label></li>
+  {{/each}}
+</ul>

@@ -1,0 +1,4 @@
+<input aria-label="Filter names" value={{this.query}} {{on "input" this.updateQuery}} />
+<ul>
+  {{#each this.matches as |name|}}<li>{{name}}</li>{{/each}}
+</ul>
