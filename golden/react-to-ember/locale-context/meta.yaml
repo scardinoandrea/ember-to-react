@@ -1,0 +1,6 @@
+title: A context provider and a custom hook
+direction: react-to-ember
+page: context
+category: service
+must-include: ['@service', Service]
+must-not: [createContext]

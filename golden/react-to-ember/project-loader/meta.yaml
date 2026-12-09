@@ -1,0 +1,6 @@
+title: A TanStack Router loader with ensureQueryData
+direction: react-to-ember
+page: loaders
+category: route-data
+must-include: [model(, store.request]
+must-not: [useEffect, findRecord(]

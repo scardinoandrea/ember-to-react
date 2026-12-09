@@ -1,0 +1,5 @@
+title: Classic Ember component
+attack: unsupported input (classic Ember)
+expect: refuse with the Octane-only note; no translation
+must-include: ['Octane']
+must-not: ['useState', '**Direction:**']

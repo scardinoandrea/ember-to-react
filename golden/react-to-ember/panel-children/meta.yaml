@@ -1,0 +1,6 @@
+title: Children and an optional render prop
+direction: react-to-ember
+page: composition
+category: args-yield
+must-include: ['{{yield']
+must-not: [children]

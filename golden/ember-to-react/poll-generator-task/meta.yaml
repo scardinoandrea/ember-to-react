@@ -1,0 +1,6 @@
+title: A polling task in legacy generator syntax (.gjs)
+direction: ember-to-react
+page: polling-and-debouncing
+category: ember-concurrency
+must-include: [refetchInterval]
+must-not: [setInterval, function*]

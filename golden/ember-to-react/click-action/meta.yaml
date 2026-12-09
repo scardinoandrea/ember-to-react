@@ -1,0 +1,6 @@
+title: An action wired to a click event
+direction: ember-to-react
+page: events
+category: action-event
+must-include: [onClick]
+must-not: ['@action', useEffect]

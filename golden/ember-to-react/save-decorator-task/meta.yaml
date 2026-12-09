@@ -1,0 +1,6 @@
+title: A drop task in legacy decorator syntax (.gjs)
+direction: ember-to-react
+page: tasks-overview
+category: ember-concurrency
+must-include: [useMutation, isPending]
+must-not: ['@dropTask']

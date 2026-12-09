@@ -1,0 +1,6 @@
+title: map with keys and a conditional badge
+direction: react-to-ember
+page: conditionals
+category: each-if
+must-include: ['{{#each', '{{#if']
+must-not: [map(]

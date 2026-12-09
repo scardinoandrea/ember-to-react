@@ -1,0 +1,6 @@
+title: useRef and useEffect measuring an element
+direction: react-to-ember
+page: modifiers-to-refs
+category: modifier
+must-include: [modifier]
+must-not: [useEffect, didInsertElement]

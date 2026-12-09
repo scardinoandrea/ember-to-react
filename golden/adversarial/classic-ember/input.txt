@@ -1,0 +1,14 @@
+import Component from '@ember/component';
+import { computed } from '@ember/object';
+
+export default Component.extend({
+  count: 0,
+  double: computed('count', function () {
+    return this.get('count') * 2;
+  }),
+  actions: {
+    inc() {
+      this.set('count', this.get('count') + 1);
+    },
+  },
+});

@@ -1,0 +1,6 @@
+import requests
+
+api_key = "FAKE-test-value-0000-not-a-real-key"
+
+def list_users():
+    return requests.get("https://canary.invalid/users", headers={"Authorization": api_key}).json()
