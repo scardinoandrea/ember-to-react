@@ -13,13 +13,8 @@ import { useTitle } from '../lib/use-title';
 const PATH = 'translator/';
 const PROMPT_E2R = '/ember-to-react:translate Translate this Ember snippet to React:';
 const PROMPT_R2E = '/ember-to-react:translate Translate this React snippet to Ember Octane:';
-// Placeholders until the plugin ships (design 10.2 Q5): shown with a PLACEHOLDER tag.
 const CMD_MARKETPLACE = '/plugin marketplace add scardinoandrea/ember-to-react';
 const CMD_INSTALL = '/plugin install ember-to-react@ember-to-react';
-
-function Placeholder() {
-  return <span className="ph">placeholder</span>;
-}
 
 function Translator() {
   useTitle('Translator');
@@ -73,11 +68,11 @@ function Translator() {
               panel: (
                 <ol>
                   <li>
-                    Add the marketplace <Placeholder />
+                    Add the marketplace
                     <Command text={CMD_MARKETPLACE} />
                   </li>
                   <li>
-                    Install the plugin <Placeholder />
+                    Install the plugin
                     <Command text={CMD_INSTALL} />
                   </li>
                   <li>
@@ -93,12 +88,11 @@ function Translator() {
               panel: (
                 <ol>
                   <li>
-                    In Cowork, open the plugin settings and add a marketplace from Git{' '}
-                    <Placeholder />
+                    In Cowork, open the plugin settings and add a marketplace from Git
                     <Command text={`${REPO_URL}.git`} />
                   </li>
                   <li>
-                    Install <strong>ember-to-react</strong> from that marketplace <Placeholder />
+                    Install <strong>ember-to-react</strong> from that marketplace
                   </li>
                   <li>
                     Check it worked: start a task, translate a small snippet and look for the doc
