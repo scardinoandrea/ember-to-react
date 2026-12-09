@@ -1,0 +1,12 @@
+packages:
+  - site
+  - tools/content
+  - samples/react
+  - samples/ember
+
+# Supply-chain settings (architecture §7.1 T6, security review L-07).
+# Keys verified against pnpm 12.18.0 on 2026-12-09.
+minimumReleaseAge: 10080 # minutes = 7 days
+minimumReleaseAgeExclude: []
+trustPolicy: no-downgrade
+onlyBuiltDependencies: []

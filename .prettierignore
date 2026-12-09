@@ -1,0 +1,10 @@
+pnpm-lock.yaml
+dist/
+coverage/
+site/src/generated/
+site/src/routeTree.gen.ts
+samples/ember/src/**/*.gts
+samples/ember/src/**/*.hbs
+LICENSE
+# Copied verbatim from the project brief.
+CLAUDE.md
