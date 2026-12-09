@@ -1,0 +1,5 @@
+{{#if this.open}}
+  <input id={{this.inputId}} aria-label="Reply" />
+{{else}}
+  <button type="button" {{on "click" this.show}}>Reply</button>
+{{/if}}
