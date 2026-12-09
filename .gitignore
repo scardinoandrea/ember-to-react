@@ -10,3 +10,6 @@ playwright-report/
 .env.*
 site/src/generated/
 dist-ssr/
+
+# Local agent worktrees
+.claude/worktrees/
