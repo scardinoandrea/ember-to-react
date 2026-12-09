@@ -11,3 +11,4 @@ CLAUDE.md
 dist-ssr/
 plugin/skills/translate/references/docs-index.md
 .claude/worktrees/
+evals/

@@ -1,6 +1,7 @@
 import { runVerifyDeployed } from './verify-deployed.ts';
 import { runBudget } from './budget.ts';
 import { runBuild } from './build.ts';
+import { runGoldenEvals, runGoldenReview } from './golden.ts';
 import { runPluginLock } from './plugin-lock.ts';
 import { runUnicodeLint } from './unicode-lint.ts';
 import { runValidate } from './validate.ts';
@@ -12,6 +13,8 @@ const commands: Record<string, () => number | Promise<number>> = {
   'plugin-lock': runPluginLock,
   budget: runBudget,
   'verify-deployed': runVerifyDeployed,
+  'golden-evals': runGoldenEvals,
+  'golden-review': runGoldenReview,
 };
 
 const name = process.argv[2] ?? '';
