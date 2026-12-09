@@ -26,6 +26,7 @@ export default tseslint.config(
   {
     ignores: [
       '**/node_modules/**',
+      '.claude/worktrees/**',
       '**/dist/**',
       'site/src/generated/**',
       'site/src/routeTree.gen.ts',
