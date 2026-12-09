@@ -133,9 +133,9 @@ function readJson(path: string, problems: string[], label: string): unknown {
   }
 }
 
-/** Removes fenced blocks and inline code spans, keeping line structure. */
+/** Removes fenced blocks (a fence closes only on a run of the same length, so nested ```` fences work) and inline code spans, keeping line structure. */
 function stripCode(text: string): string {
-  const noFences = text.replace(/^[ \t]*(```|~~~)[^\n]*\n[\s\S]*?^[ \t]*\1[^\n]*$/gm, (m) =>
+  const noFences = text.replace(/^[ \t]*(`{3,}|~{3,})[^\n]*\n[\s\S]*?^[ \t]*\1[^\n]*$/gm, (m) =>
     m.replace(/[^\n]/g, ' '),
   );
   return noFences.replace(/`[^`\n]*`/g, (m) => ' '.repeat(m.length));
