@@ -55,7 +55,7 @@ export const REQUIRED_DISALLOWED_TOOLS = [
   'EnterWorktree',
 ];
 
-const AT_ALLOWLIST = [
+export const AT_ALLOWLIST = [
   '@tracked',
   '@action',
   '@service',
