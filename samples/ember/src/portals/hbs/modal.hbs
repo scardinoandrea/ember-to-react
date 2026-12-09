@@ -1,0 +1,8 @@
+{{#if this.destination}}
+  {{#in-element this.destination insertBefore=null}}
+    <div role="dialog" aria-label="Details">
+      {{yield}}
+      <button type="button" {{on "click" @onClose}}>Close</button>
+    </div>
+  {{/in-element}}
+{{/if}}
