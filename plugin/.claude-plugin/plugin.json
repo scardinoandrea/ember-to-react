@@ -1,0 +1,11 @@
+{
+  "name": "ember-to-react",
+  "displayName": "Ember <-> React translator",
+  "version": "0.0.0",
+  "description": "Translate one pasted Ember Octane 6.12 snippet to React 19 + TypeScript + TanStack, or back, with 3-6 explanation bullets that link to the ember-to-react docs.",
+  "author": { "name": "Andrea Scardino" },
+  "homepage": "https://scardinoandrea.github.io/ember-to-react/translator/",
+  "repository": "https://github.com/scardinoandrea/ember-to-react",
+  "license": "MIT",
+  "keywords": ["ember", "react", "migration", "tanstack"]
+}

@@ -9,3 +9,5 @@ LICENSE
 # Copied verbatim from the project brief.
 CLAUDE.md
 dist-ssr/
+plugin/skills/translate/references/docs-index.md
+.claude/worktrees/

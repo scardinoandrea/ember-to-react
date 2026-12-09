@@ -1,0 +1,12 @@
+{
+  "name": "ember-to-react",
+  "owner": { "name": "Andrea Scardino" },
+  "description": "Ember Octane <-> React 19 + TanStack translator skill",
+  "plugins": [
+    {
+      "name": "ember-to-react",
+      "source": "./plugin",
+      "description": "Translate pasted Ember Octane <-> React 19 snippets with docs-linked explanations"
+    }
+  ]
+}
