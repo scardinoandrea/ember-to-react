@@ -285,11 +285,11 @@ class Counter extends Component {
           </h2>
         </div>
         <p>
-          This site has no backend and never receives your code. Translations run in{' '}
-          <strong>your</strong> Claude under <strong>your</strong> data settings, so don't paste
-          proprietary code or secrets (a pasted secret is already sent: rotate it). Run the
-          translator from an empty folder, without auto-approve or broad allow rules. It only links
-          to <code>{SITE_URL.replace('https://', '')}docs/…</code>; don't click anything else in its
+          This site never sees your code. Translations run in <strong>your</strong> Claude under{' '}
+          <strong>your</strong> data settings, so don't paste proprietary code or secrets (a pasted
+          secret is already sent: rotate it). Run the translator from an empty folder, without
+          auto-approve or broad allow rules. It only links to{' '}
+          <code>{SITE_URL.replace('https://', '')}docs/…</code>; don't click anything else in its
           output.
         </p>
       </aside>
