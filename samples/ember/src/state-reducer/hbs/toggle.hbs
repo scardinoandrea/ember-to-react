@@ -1,0 +1,4 @@
+<button type="button" aria-pressed={{if this.on "true" "false"}} {{on "click" this.toggle}}>
+  {{if this.on "On" "Off"}} ({{this.count}})
+</button>
+<button type="button" {{on "click" this.reset}}>Reset</button>

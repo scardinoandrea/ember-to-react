@@ -1,0 +1,4 @@
+<Disclosure as |d|>
+  <button type="button" {{on "click" d.toggle}}>Details</button>
+  {{#if d.isOpen}}<p>Shipping takes two days.</p>{{/if}}
+</Disclosure>
