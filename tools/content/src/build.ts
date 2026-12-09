@@ -25,6 +25,7 @@ import { type MdNode } from './markdown.ts';
 import { PRE_RELEASE_PLUGIN_VERSION } from './page-ids.ts';
 import { DOCS_BASE, paths, repoRoot } from './paths.ts';
 import { resolveSamplePath, type Side } from './samples.ts';
+import { AT_ALLOWLIST } from './plugin-lock.ts';
 import { checkText } from './unicode.ts';
 import { type Page, validateContent } from './validate.ts';
 
@@ -271,6 +272,8 @@ function plain(nodes: DocNode[]): string {
 
 // ---------- search ----------
 
+const SEARCH_TEXT_WORDS = 80;
+
 function searchDocs(page: Page, data: PageData, sectionTitle: string) {
   const fm = page.fm;
   const ember = [...fm.keywords.ember, ...fm.mapping.map((m) => m.ember)];
@@ -294,7 +297,8 @@ function searchDocs(page: Page, data: PageData, sectionTitle: string) {
         id: `${page.id}#${current.id}`,
         heading: current.heading,
         anchor: current.id,
-        text: current.text.join(' '),
+        // First 80 words only: keeps the serialized index under the 90 KB budget (3.10).
+        text: current.text.join(' ').split(/\s+/).slice(0, SEARCH_TEXT_WORDS).join(' '),
       });
   };
   for (const n of data.body) {
@@ -362,15 +366,24 @@ const TRIPWIRE = /ignore|instruction|assistant|system|prompt/i;
 
 /** Normalises prose to the docs-index cell charset; anything else left over is an error. */
 function clean(value: string): string {
-  return value
-    .replace(/`/g, '')
-    .replace(/→/g, 'to')
-    .replace(/&/g, 'and')
-    .replace(/\+\+/g, ' increment')
-    .replace(/\s*\+\s*/g, ' and ')
-    .replace(/[’'"“”]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
+  return (
+    value
+      .replace(/`/g, '')
+      // Keep the index inside the plugin lock (4.6): no HTML-looking tags, only allowlisted @-tokens.
+      .replace(/<\/?([A-Za-z!][^>]*)>/g, '$1')
+      .replace(/@[A-Za-z][\w./-]*/g, (t) =>
+        AT_ALLOWLIST.some((ok) => (ok.endsWith('/') ? t.startsWith(ok) : t === ok))
+          ? t
+          : `${t.slice(1)} arg`,
+      )
+      .replace(/→/g, 'to')
+      .replace(/&/g, 'and')
+      .replace(/\+\+/g, ' increment')
+      .replace(/\s*\+\s*/g, ' and ')
+      .replace(/[’'"“”]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+  );
 }
 
 /** Shortens at a word boundary to fit `max`, marking the cut with "...". */
@@ -406,9 +419,17 @@ export function docsIndex(data: PageData[], sectionShort: Map<string, string>, d
     rows.push(
       `| ${pageUrl} | ${cell(fit(`${sec} › ${p.title}`, 70), 70, p.id)} | ${terms('ember')} | ${terms('react')} |`,
     );
-    for (const m of p.mapping)
+    // One row per anchor (mapping rows sharing an anchor are merged); the terms columns stay
+    // empty on anchor rows because the label already reads "ember to react" (48k cap, 4.3).
+    const byAnchor = new Map<string, string[]>();
+    for (const m of p.mapping) {
+      const labels = byAnchor.get(m.anchor) ?? [];
+      labels.push(`${clean(m.ember)} to ${clean(m.react)}`);
+      byAnchor.set(m.anchor, labels);
+    }
+    for (const [anchor, labels] of byAnchor)
       rows.push(
-        `| ${pageUrl}#${m.anchor} | ${cell(fit(`${sec} › ${m.ember} to ${m.react}`, 70), 70, p.id)} | ${cell(fit(m.ember, 40), 40, p.id)} | ${cell(fit(m.react, 40), 40, p.id)} |`,
+        `| ${pageUrl}#${anchor} | ${cell(fit(`${sec} › ${labels.join(', ')}`, 70), 70, p.id)} |  |  |`,
       );
   }
   const text = [
