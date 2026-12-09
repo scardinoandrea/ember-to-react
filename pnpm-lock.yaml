@@ -206,8 +206,8 @@ importers:
         specifier: 5.3.13
         version: 5.3.13(52babe966ffe67e2c45959f865265f72)
       '@ember-data/model':
-        specifier: 5.3.13
-        version: 5.3.13(760107974aa9cf14b1848e89d986edd3)
+        specifier: 5.9.1
+        version: 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@ember-data/request':
         specifier: 5.3.13
         version: 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
@@ -998,6 +998,9 @@ packages:
       '@ember-data/json-api':
         optional: true
 
+  '@ember-data/model@5.9.1':
+    resolution: {integrity: sha512-SbU1zxt1yl+CxYL8edsc2JELEVTi/RbG2tEzXgqXodrTi5oA4+yzo4too9wtrFSggztb5iaxPotsj61R0XDQUQ==}
+
   '@ember-data/request-utils@5.3.13':
     resolution: {integrity: sha512-a6JLegqJ/GwLkOXU77RE38E8hkhsvFjpZFQUIVMdFuINz7sy1lhC8koatxDzTU3glAYH1zoA12UZ8AJU0wXoKQ==}
     engines: {node: '>= 18.20.8'}
@@ -1206,6 +1209,18 @@ packages:
 
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
+
+  '@manypkg/find-root@3.1.0':
+    resolution: {integrity: sha512-BcSqCyKhBVZ5YkSzOiheMCV41kqAFptW6xGqYSTjkVTl9XQpr+pqHhwgGCOHQtjDCv7Is6EFyA14Sm5GVbVABA==}
+    engines: {node: '>=20.0.0'}
+
+  '@manypkg/get-packages@3.1.0':
+    resolution: {integrity: sha512-0TbBVyvPrP7xGYBI/cP8UP+yl/z+HtbTttAD7FMAJgn/kXOTwh5/60TsqP9ZYY710forNfyV0N8P/IE/ujGZJg==}
+    engines: {node: '>=20.0.0'}
+
+  '@manypkg/tools@2.1.2':
+    resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
+    engines: {node: '>=20.0.0'}
 
   '@napi-rs/wasm-runtime@1.2.6':
     resolution: {integrity: sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==}
@@ -1789,9 +1804,26 @@ packages:
     resolution: {integrity: sha512-cvaZE2tF73o+DvXkKmu7WU65tDffAZKQgRh3HWnVWksWs7B4rn86zGg3uUh6edKnpZ76o7xQ0cBaqdQkoDJ5Ng==}
     engines: {node: '>= 18.20.8'}
 
+  '@warp-drive/build-config@5.9.1':
+    resolution: {integrity: sha512-atPMCxb1S3jR1IF0v8XNWujiAztnNwubJicQABA2vBL2cdw2Or/xce2KyCvGZh1rJEQy1NkCeIQRCs7O1UO5OA==}
+
   '@warp-drive/core-types@0.0.3':
     resolution: {integrity: sha512-8dJY4CIekQSndEL5ORvWoYOLBL1u7YREth3jPmZQTpMGmUFc23f1WzgBKNesXV1cXGl7AUum+wvavOtvyUFzzg==}
     engines: {node: '>= 18.20.8'}
+
+  '@warp-drive/core@5.9.1':
+    resolution: {integrity: sha512-7HJ6G4+mmTjya8+qOh31KDWQ2uELuwcOtRGDVE7qTzhOzDiFpAMbK87LlK+5I+tw++NqKfriA1X3DbquCoxMVQ==}
+
+  '@warp-drive/legacy@5.9.1':
+    resolution: {integrity: sha512-OtQuzBFsMt54Es+xsoWIxgEM6+NN0VW1Ta5/WYcxJ9hpAJIq80L6+Ras02jxAUtDukuEA5OON83dsMhh8FEJYg==}
+    peerDependencies:
+      '@warp-drive/core': 5.9.1
+      '@warp-drive/utilities': 5.9.1
+
+  '@warp-drive/utilities@5.9.1':
+    resolution: {integrity: sha512-3ECkyc3K6pdfzxBrMUDHHT6zAoS0eTL7mNy9F5FYqL0cfsQI0YR+gV0lvJFLK4zPaxm1OVwGoMohFPGrMHiUaA==}
+    peerDependencies:
+      '@warp-drive/core': 5.9.1
 
   acorn-jsx@5.3.2:
     resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
@@ -1851,6 +1883,9 @@ packages:
   array-includes@3.2.0:
     resolution: {integrity: sha512-VXY5eFRarnXcYxwBjJzPmEhH55+rmP79/+ueDhi0F+TuqfHCItagIHqxeUZrmgrOPa31QTh9H85DjX3FfJ0FTg==}
     engines: {node: '>= 0.4'}
+
+  array-timsort@1.0.3:
+    resolution: {integrity: sha512-/+3GRL7dDAGEfM6TseQk/U+mi18TU2Ms9I3UlLdUMhz2hbvGNTKdj9xniwXfUqgYhHxRx0+8UnKkvlNwVU+cWQ==}
 
   array.prototype.flat@1.3.3:
     resolution: {integrity: sha512-rwG/ja1neyLqCuGZ5YYrznA62D4mZXg0i1cIskIUKSiqF3Cje9/wXAls9B9s1Wa2fomMsIv8czB8jZcPmxCXFg==}
@@ -1927,6 +1962,12 @@ packages:
     engines: {node: '>=6'}
     peerDependencies:
       '@babel/core': ^7.0.0
+
+  babel-plugin-debug-macros@2.0.1:
+    resolution: {integrity: sha512-Wdq9tSt+0IrZlJGFOq+m98CwOS406HDJKNZUBVaewHUPNEXrM1nHSX0fjgG7wZdhuJms7nIr3BAoA1BviPDOxg==}
+    engines: {node: '>=16'}
+    peerDependencies:
+      '@babel/core': ^7.0.0 || ^8.0.0
 
   babel-plugin-ember-data-packages-polyfill@0.1.2:
     resolution: {integrity: sha512-kTHnOwoOXfPXi00Z8yAgyD64+jdSXk3pknnS7NlqnCKAU6YDkXZ4Y7irl66kaZjZn0FBBt0P4YOZFZk85jYOww==}
@@ -2126,6 +2167,10 @@ packages:
 
   comma-separated-tokens@2.0.3:
     resolution: {integrity: sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg==}
+
+  comment-json@5.0.0:
+    resolution: {integrity: sha512-uiqLcOiVDJtBP8WGkZHEP+FZIhTzP1dxvn59EfoYUi9gqupjrBWVQkO2atDrbnKPwLeotFYDsuNb26uBMqB+hw==}
+    engines: {node: '>= 6'}
 
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
@@ -2837,6 +2882,9 @@ packages:
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
+
+  jju@1.4.0:
+    resolution: {integrity: sha512-8wb9Yw966OSxApiCt0K3yNJL8pnNeIv+OEq2YMidz4FKP6nonSRoOXc80iXY4JaN2FC11B9qsNmDsm+ZOfMROA==}
 
   js-string-escape@1.0.1:
     resolution: {integrity: sha512-Smw4xcfIQ5LVjAOuJCvN/zIodzA/BBSsluuoSykP+lUvScIi4U6RJLfwHet5cxFnCswUjISV8oAXaqaJDY3chg==}
@@ -4060,6 +4108,10 @@ packages:
     resolution: {integrity: sha512-IC8sL7aB4/ZgFcGI2T1LczZeFWZ06b3zoHH7jBPyHxOtIIz1jppWHjjEXkOFvFojBVAK9pV7g47xOZ4LW3QLfg==}
     engines: {node: 8.* || >= 10.*}
 
+  warp-drive@0.2.1:
+    resolution: {integrity: sha512-53UOA9HFdyOm6WvT7nt2OTvVvHRRTKBh+svR4jXOdocErUJ+bvfsWia4994D+hqJVdI/B9m5z4wBDBRPd13SmA==}
+    hasBin: true
+
   webpack-virtual-modules@0.6.2:
     resolution: {integrity: sha512-66/V2i5hQanC51vBQKPH4aI8NMAcBW59FVBs+rC7eGHupMyfn34q7rZIE+ETlJ+XTevqfUhVVBgSUNSW2flEUQ==}
 
@@ -5010,6 +5062,18 @@ snapshots:
       - '@glint/template'
       - supports-color
 
+  '@ember-data/model@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)':
+    dependencies:
+      '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      '@warp-drive/core': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      '@warp-drive/legacy': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(@warp-drive/utilities@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0))(supports-color@7.2.0)
+      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
+      warp-drive: 0.2.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@glint/template'
+      - supports-color
+
   '@ember-data/request-utils@5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
@@ -5280,6 +5344,21 @@ snapshots:
       keyv: 5.6.0
 
   '@keyv/serialize@1.1.1': {}
+
+  '@manypkg/find-root@3.1.0':
+    dependencies:
+      '@manypkg/tools': 2.1.2
+
+  '@manypkg/get-packages@3.1.0':
+    dependencies:
+      '@manypkg/find-root': 3.1.0
+      '@manypkg/tools': 2.1.2
+
+  '@manypkg/tools@2.1.2':
+    dependencies:
+      jju: 1.4.0
+      tinyglobby: 0.2.17
+      yaml: 2.9.1
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
     dependencies:
@@ -5813,10 +5892,50 @@ snapshots:
       - '@glint/template'
       - supports-color
 
+  '@warp-drive/build-config@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)':
+    dependencies:
+      '@embroider/addon-shim': 1.11.0
+      '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      babel-import-util: 3.0.1
+      babel-plugin-debug-macros: 2.0.1(@babel/core@7.29.16(supports-color@7.2.0))
+      semver: 7.8.6
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@glint/template'
+      - supports-color
+
   '@warp-drive/core-types@0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)':
     dependencies:
       '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
       '@warp-drive/build-config': 0.0.3(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@glint/template'
+      - supports-color
+
+  '@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)':
+    dependencies:
+      '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      '@warp-drive/build-config': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@glint/template'
+      - supports-color
+
+  '@warp-drive/legacy@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(@warp-drive/utilities@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0))(supports-color@7.2.0)':
+    dependencies:
+      '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      '@warp-drive/core': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@glint/template'
+      - supports-color
+
+  '@warp-drive/utilities@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(@warp-drive/core@5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0))(supports-color@7.2.0)':
+    dependencies:
+      '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      '@warp-drive/core': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
@@ -5877,6 +5996,8 @@ snapshots:
       es-shim-unscopables: 1.1.0
       is-string: 1.1.1
       math-intrinsics: 1.1.0
+
+  array-timsort@1.0.3: {}
 
   array.prototype.flat@1.3.3:
     dependencies:
@@ -5974,6 +6095,12 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.16(supports-color@7.2.0)
       semver: 5.7.3
+
+  babel-plugin-debug-macros@2.0.1(@babel/core@7.29.16(supports-color@7.2.0)):
+    dependencies:
+      '@babel/core': 7.29.16(supports-color@7.2.0)
+      babel-import-util: 2.1.1
+      semver: 7.8.6
 
   babel-plugin-ember-data-packages-polyfill@0.1.2:
     dependencies:
@@ -6254,6 +6381,11 @@ snapshots:
   color-name@1.1.4: {}
 
   comma-separated-tokens@2.0.3: {}
+
+  comment-json@5.0.0:
+    dependencies:
+      array-timsort: 1.0.3
+      esprima: 4.0.1
 
   concat-map@0.0.1: {}
 
@@ -7181,6 +7313,8 @@ snapshots:
       '@pkgjs/parseargs': 0.11.0
 
   jiti@2.7.0: {}
+
+  jju@1.4.0: {}
 
   js-string-escape@1.0.1: {}
 
@@ -8646,6 +8780,20 @@ snapshots:
       ensure-posix-path: 1.1.1
       matcher-collection: 2.0.1
       minimatch: 3.1.5
+
+  warp-drive@0.2.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0):
+    dependencies:
+      '@embroider/macros': 1.21.4(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      '@manypkg/get-packages': 3.1.0
+      '@warp-drive/core': 5.9.1(@babel/core@7.29.16(supports-color@7.2.0))(@glint/template@1.11.1)(supports-color@7.2.0)
+      comment-json: 5.0.0
+      debug: 4.4.3(supports-color@7.2.0)
+      inflection: 3.0.2
+      semver: 7.8.6
+    transitivePeerDependencies:
+      - '@babel/core'
+      - '@glint/template'
+      - supports-color
 
   webpack-virtual-modules@0.6.2: {}
 

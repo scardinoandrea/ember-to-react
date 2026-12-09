@@ -8,7 +8,7 @@
   "devDependencies": {
     "@ember-data/json-api": "5.3.13",
     "@ember-data/legacy-compat": "5.3.13",
-    "@ember-data/model": "5.3.13",
+    "@ember-data/model": "5.9.1",
     "@ember-data/request": "5.3.13",
     "@ember-data/store": "5.3.13",
     "@glimmer/component": "2.2.1",
