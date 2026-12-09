@@ -6,6 +6,7 @@
     "typecheck": "tsc -p ."
   },
   "devDependencies": {
+    "minisearch": "7.2.0",
     "remark-directive": "4.0.0",
     "remark-frontmatter": "5.0.0",
     "remark-gfm": "4.0.1",

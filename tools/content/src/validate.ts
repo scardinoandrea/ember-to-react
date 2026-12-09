@@ -32,20 +32,16 @@ export interface Page {
 const PAIR_ATTRS: Record<string, { required: string[]; optional: string[] }> = {
   pair: {
     required: ['id', 'title', 'react'],
-    optional: ['ember', 'ember-hbs', 'ember-classic', 'ember-generator', 'ember-decorator'],
+    optional: ['ember', 'ember-hbs', 'ember-classic'],
   },
   'pair-compiler': {
     required: ['id', 'title', 'react', 'react-compiler'],
-    optional: ['ember', 'ember-hbs', 'ember-classic', 'ember-generator', 'ember-decorator'],
+    optional: ['ember', 'ember-hbs', 'ember-classic'],
   },
 };
-const EMBER_PAIR_KEYS = [
-  'ember',
-  'ember-hbs',
-  'ember-classic',
-  'ember-generator',
-  'ember-decorator',
-];
+// ember-concurrency 5 supports only async-arrow tasks, so there are no generator/decorator
+// variants (Andrea, 2026-12-09).
+const EMBER_PAIR_KEYS = ['ember', 'ember-hbs', 'ember-classic'];
 
 function line(node: MdNode): string {
   return node.position ? `:${node.position.start.line}` : '';
