@@ -1,0 +1,7 @@
+title: A tracked counter with an action
+direction: ember-to-react
+page: tracked-to-usestate
+category: tracked-state
+starter: true
+must-include: [useState]
+must-not: [useEffect, class]

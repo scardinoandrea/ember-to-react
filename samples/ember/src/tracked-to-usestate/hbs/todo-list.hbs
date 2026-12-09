@@ -1,0 +1,8 @@
+<form {{on "submit" this.add}}>
+  <input aria-label="New todo" value={{this.draft}} {{on "input" this.updateDraft}} />
+  <button type="submit">Add</button>
+</form>
+<p>{{this.remaining}} to do</p>
+<ul>
+  {{#each this.items as |item|}}<li>{{item}}</li>{{/each}}
+</ul>

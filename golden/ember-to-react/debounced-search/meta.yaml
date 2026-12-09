@@ -1,0 +1,7 @@
+title: A debounced search with a restartable task
+direction: ember-to-react
+page: tasks-overview
+category: ember-concurrency
+starter: true
+must-include: [useQuery]
+must-not: [setTimeout in useEffect for fetching]
