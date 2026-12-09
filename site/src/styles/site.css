@@ -1163,15 +1163,6 @@ ol.gotchas li::before {
   color: var(--muted);
   font-family: var(--f-mono);
 }
-.ph {
-  font: 12px var(--f-mono);
-  color: var(--stamp-partial);
-  border: 1.5px dashed currentColor;
-  padding: 0 5px;
-  border-radius: 4px;
-  margin-left: 6px;
-  text-transform: uppercase;
-}
 .resp-wrap {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 250px;
