@@ -73,6 +73,8 @@ jobs:
           node-version-file: .nvmrc
           package-manager-cache: false
       - run: pnpm install --frozen-lockfile
+      # docs-index.md is generated (gitignored); rebuild it from content to get the URL list.
+      - run: pnpm content:build
       # Every index URL -> 200 + id="<anchor>", build-sha meta == this commit; 10 retries x 30 s.
       - run: pnpm verify:deployed
         env:
