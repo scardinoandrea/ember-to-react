@@ -1,0 +1,4 @@
+<input aria-label="Name" value={{@user.name}} {{on "input" this.updateName}} />
+{{#if @user.hasDirtyAttributes}}
+  <button type="button" {{on "click" this.discard}}>Discard</button>
+{{/if}}
