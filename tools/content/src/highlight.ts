@@ -60,7 +60,7 @@ const theme: ThemeRegistration = {
   ],
 };
 
-export const LANGS = ['tsx', 'typescript', 'handlebars', 'glimmer-ts'] as const;
+export const LANGS = ['tsx', 'typescript', 'handlebars', 'glimmer-ts', 'glimmer-js'] as const;
 type Lang = (typeof LANGS)[number];
 
 let highlighter: HighlighterGeneric<Lang, 'e2r-classes'> | undefined;
@@ -71,6 +71,7 @@ export async function initHighlighter(): Promise<void> {
 
 export function langForFile(name: string): Lang {
   if (name.endsWith('.gts')) return 'glimmer-ts';
+  if (name.endsWith('.gjs')) return 'glimmer-js';
   if (name.endsWith('.hbs')) return 'handlebars';
   if (name.endsWith('.tsx')) return 'tsx';
   return 'typescript';
@@ -83,6 +84,7 @@ const FENCE_LANGS: Record<string, Lang> = {
   hbs: 'handlebars',
   handlebars: 'handlebars',
   gts: 'glimmer-ts',
+  gjs: 'glimmer-js',
 };
 
 export function langForFence(lang: string | undefined): Lang | null {

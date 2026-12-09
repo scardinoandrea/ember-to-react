@@ -68,11 +68,13 @@ const fileName = (rel: string) => rel.split('/').at(-1) ?? rel;
 const fenceFor = (name: string) =>
   name.endsWith('.gts')
     ? 'gts'
-    : name.endsWith('.hbs')
-      ? 'hbs'
-      : name.endsWith('.tsx')
-        ? 'tsx'
-        : 'ts';
+    : name.endsWith('.gjs')
+      ? 'gjs'
+      : name.endsWith('.hbs')
+        ? 'hbs'
+        : name.endsWith('.tsx')
+          ? 'tsx'
+          : 'ts';
 
 function loadSample(side: Side, rel: string): CodeFile & { raw: string } {
   const r = resolveSamplePath(side, rel.trim());
