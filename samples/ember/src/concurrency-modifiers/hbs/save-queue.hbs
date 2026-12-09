@@ -1,0 +1,3 @@
+<input aria-label="Note" value={{this.note}} {{on "input" this.onInput}} />
+<button type="button" {{on "click" this.onSave}}>Save</button>
+{{#if this.saveTask.isRunning}}<p>Saving...</p>{{/if}}

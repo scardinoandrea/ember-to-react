@@ -1,0 +1,6 @@
+{{#if this.error}}
+  <p role="alert">Could not load: {{this.error}}</p>
+  <button type="button" {{on "click" this.loadTask.perform}}>Try again</button>
+{{else}}
+  <p>{{this.name}}</p>
+{{/if}}

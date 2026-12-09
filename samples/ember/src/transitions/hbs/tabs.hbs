@@ -1,0 +1,6 @@
+{{#each this.tabs as |tab|}}
+  <button type="button" {{on "click" (fn this.selectTask.perform tab)}}>{{tab}}</button>
+{{/each}}
+<ul aria-busy={{this.selectTask.isRunning}}>
+  {{#each this.items as |item|}}<li>{{item}}</li>{{/each}}
+</ul>
