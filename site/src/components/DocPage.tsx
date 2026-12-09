@@ -8,16 +8,14 @@ import { renderNodes } from './DocBody';
 import { MappingTable, Ticked } from './MappingTable';
 import { Sidebar } from './Sidebar';
 import { Stamp } from './Stamp';
-import { TocAside, TocDisclosure } from './Toc';
 
-export function DocLayout({ children, aside }: { children: ReactNode; aside?: ReactNode }) {
+export function DocLayout({ children }: { children: ReactNode }) {
   return (
-    <div className={`docs${aside ? ' with-toc' : ''}`}>
+    <div className="docs">
       <div className="sidebar-col">
         <Sidebar />
       </div>
       {children}
-      {aside}
     </div>
   );
 }
@@ -31,7 +29,7 @@ export function DocPage({ page }: { page: PageData }) {
   const hasRefs = page.refs.ember.length + page.refs.react.length > 0;
 
   return (
-    <DocLayout aside={stub ? undefined : <TocAside entries={page.toc} />}>
+    <DocLayout>
       <article className="sheet margin doc" aria-labelledby="doc-h1">
         <p className="crumb">
           <Link to="/docs/">Docs</Link> <span aria-hidden="true">›</span>{' '}
@@ -53,7 +51,6 @@ export function DocPage({ page }: { page: PageData }) {
             React 19 · Ember 6.12 · TanStack Query v5 · TanStack Router v1
           </span>
         </div>
-        {!stub && <TocDisclosure entries={page.toc} />}
 
         {stub ? (
           <div className="empty dashed">
