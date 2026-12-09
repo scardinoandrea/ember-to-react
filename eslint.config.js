@@ -46,6 +46,18 @@ export default tseslint.config(
       ...reactHooks.configs.recommended.rules,
       ...jsxA11y.flatConfigs.strict.rules,
       ...noDangerNoStyle,
+      // Scrollable code blocks must be keyboard-focusable (WCAG 2.1.1); tab panels take focus on deep links.
+      'jsx-a11y/no-noninteractive-tabindex': ['error', { tags: ['pre'], roles: ['tabpanel'] }],
     },
+  },
+  {
+    // Playwright fixtures and specs are not React code.
+    files: ['site/e2e/**/*.ts', 'site/playwright.config.ts'],
+    languageOptions: { globals: { ...globals.node } },
+    rules: { 'react-hooks/rules-of-hooks': 'off' },
+  },
+  {
+    files: ['site/public/**/*.js'],
+    languageOptions: { globals: { ...globals.browser } },
   },
 );

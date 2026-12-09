@@ -8,3 +8,4 @@ samples/ember/src/**/*.hbs
 LICENSE
 # Copied verbatim from the project brief.
 CLAUDE.md
+dist-ssr/

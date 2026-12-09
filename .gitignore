@@ -9,4 +9,4 @@ playwright-report/
 .env
 .env.*
 site/src/generated/
-site/src/routeTree.gen.ts
+dist-ssr/
