@@ -1,0 +1,5 @@
+<form {{on "submit" this.submit}}>
+  <input name="email" type="email" aria-label="Email" />
+  <button type="submit" disabled={{this.subscribe.isRunning}}>Subscribe</button>
+  <p>{{this.message}}</p>
+</form>

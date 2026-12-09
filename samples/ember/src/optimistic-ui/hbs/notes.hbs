@@ -1,0 +1,9 @@
+<form {{on "submit" this.submit}}>
+  <input name="text" aria-label="Note" />
+  <SubmitButton @label="Post" @running={{this.add.isRunning}} />
+  <ul>
+    {{#each this.notes key="id" as |note|}}
+      <li>{{note.text}}{{if note.pending " (sending...)"}}</li>
+    {{/each}}
+  </ul>
+</form>

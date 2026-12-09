@@ -1,0 +1,7 @@
+<ul>
+  {{#each @tasks key="id" as |task|}}
+    <li>{{task.title}}</li>
+  {{else}}
+    <li>No tasks</li>
+  {{/each}}
+</ul>

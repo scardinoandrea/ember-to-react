@@ -1,0 +1,6 @@
+<input type="email" aria-label="Email" value={{this.email}} {{on "input" this.updateEmail}} />
+<label>
+  <input type="checkbox" checked={{this.subscribed}} {{on "change" this.toggleSubscribed}} />
+  Send me updates
+</label>
+<p>{{this.email}} {{if this.subscribed "will" "will not"}} get updates</p>

@@ -1,0 +1,5 @@
+{{#let (unique-id) as |id|}}
+  <label for={{id}}>{{@label}}</label>
+  <input id={{id}} aria-describedby={{concat id "-hint"}} />
+  <p id={{concat id "-hint"}}>{{@hint}}</p>
+{{/let}}

@@ -1,0 +1,3 @@
+<p id={{concat "price-" this.chosen}}>{{format-price this.price}}</p>
+<button type="button" {{on "click" (fn this.choose "small")}}>Small</button>
+<button type="button" {{on "click" (fn this.choose "large")}}>Large</button>

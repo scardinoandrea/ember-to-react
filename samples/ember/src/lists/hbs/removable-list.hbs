@@ -1,0 +1,10 @@
+<ul>
+  {{#each this.tasks key="id" as |task|}}
+    <li>
+      {{task.title}}
+      <button type="button" {{on "click" (fn this.remove task.id)}}>Remove</button>
+    </li>
+  {{else}}
+    <li>All done</li>
+  {{/each}}
+</ul>
