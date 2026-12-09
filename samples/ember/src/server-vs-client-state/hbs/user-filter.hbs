@@ -1,0 +1,4 @@
+<input aria-label="Filter users" value={{this.filter}} {{on "input" this.updateFilter}} />
+<ul>
+  {{#each this.visible as |user|}}<li>{{user.name}}</li>{{/each}}
+</ul>

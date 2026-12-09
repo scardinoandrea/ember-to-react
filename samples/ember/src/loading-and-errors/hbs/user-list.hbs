@@ -1,0 +1,8 @@
+{{#if this.loadTask.isRunning}}
+  <p>Loading...</p>
+{{else if this.loadTask.last.isError}}
+  <p role="alert">Could not load users.</p>
+  <button type="button" {{on "click" this.retry}}>Retry</button>
+{{else}}
+  <ul>{{#each this.loadTask.last.value as |name|}}<li>{{name}}</li>{{/each}}</ul>
+{{/if}}
