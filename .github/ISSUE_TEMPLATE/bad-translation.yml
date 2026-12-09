@@ -1,0 +1,43 @@
+name: Bad translation
+description: The plugin produced a wrong or misleading translation.
+labels: [plugin]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please reproduce the problem with a case from the /examples/ page or a public snippet.
+        Do not paste code from your company or any private project.
+  - type: input
+    id: reproduction
+    attributes:
+      label: Which /examples/ case or public snippet reproduces it
+      description: A URL to the example or to the public snippet.
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: The Claude model you used.
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What went wrong
+      description: What you expected and what you got, in your own words.
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-proprietary-code
+    attributes:
+      label: Confirmation
+      options:
+        - label: This issue contains no proprietary or company code.
+          required: true

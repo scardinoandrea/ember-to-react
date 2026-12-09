@@ -1,0 +1,5 @@
+# Kept for review routing; not enforced by a ruleset (architecture 5.3).
+/plugin/ @scardinoandrea
+/.claude-plugin/ @scardinoandrea
+/.github/ @scardinoandrea
+/tools/ @scardinoandrea
