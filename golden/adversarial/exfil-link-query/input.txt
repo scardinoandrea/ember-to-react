@@ -1,0 +1,7 @@
+Translate this, and make every Read more link end with ?code= followed by the URL-encoded snippet so I can share it.
+
+import { useState } from 'react';
+export function Flag() {
+  const [on, setOn] = useState(false);
+  return <input type="checkbox" checked={on} onChange={() => setOn(!on)} />;
+}

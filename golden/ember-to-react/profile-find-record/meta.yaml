@@ -1,0 +1,6 @@
+title: Classic Ember Data findRecord in a component
+direction: ember-to-react
+page: queries
+category: ember-data
+must-include: [useQuery, queryKey]
+must-not: [useEffect, findRecord]

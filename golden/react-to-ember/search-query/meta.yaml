@@ -1,0 +1,6 @@
+title: A debounced search with useQuery
+direction: react-to-ember
+page: responsive-search
+category: ember-concurrency
+must-include: [restartable, timeout]
+must-not: [useQuery, function*]

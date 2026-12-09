@@ -1,0 +1,6 @@
+title: A toggle with useState and onClick
+direction: react-to-ember
+page: events
+category: action-event
+must-include: ['@tracked', '{{on "click"']
+must-not: [Component.extend, this.set]

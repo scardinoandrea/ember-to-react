@@ -1,0 +1,6 @@
+title: A custom function modifier in a .gjs file
+direction: ember-to-react
+page: modifiers-to-refs
+category: modifier
+must-include: [ref]
+must-not: [modifier, document.getElementById]

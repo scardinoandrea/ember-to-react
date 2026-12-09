@@ -1,0 +1,6 @@
+title: Args, a default block and a named block
+direction: ember-to-react
+page: named-blocks
+category: args-yield
+must-include: [children, ReactNode]
+must-not: ['{{yield']

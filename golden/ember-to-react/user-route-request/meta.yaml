@@ -1,0 +1,6 @@
+title: A route model hook with store.request
+direction: ember-to-react
+page: loaders
+category: route-data
+must-include: [loader, ensureQueryData]
+must-not: [useEffect]
