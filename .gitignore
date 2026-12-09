@@ -13,3 +13,6 @@ dist-ssr/
 
 # Local agent worktrees
 .claude/worktrees/
+
+# Generated eval cases (pnpm golden:evals) and their results
+evals/
