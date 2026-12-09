@@ -1,0 +1,7 @@
+<section role="dialog" aria-label="Dialog">
+  <header>{{yield to="header"}}</header>
+  <div>{{yield to="body"}}</div>
+  {{#if (has-block "footer")}}
+    <footer>{{yield to="footer"}}</footer>
+  {{/if}}
+</section>

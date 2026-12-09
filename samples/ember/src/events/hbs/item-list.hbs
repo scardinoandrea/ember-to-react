@@ -1,0 +1,5 @@
+<ul>
+  {{#each this.items as |item|}}
+    <li>{{item}} <button type="button" {{on "click" (fn this.remove item)}}>Remove</button></li>
+  {{/each}}
+</ul>

@@ -1,0 +1,4 @@
+<input type="search" aria-label="Filter" value={{this.query}} {{on "input" this.update}} />
+<ul>
+  {{#each this.matches as |todo|}}<li>{{todo}}</li>{{/each}}
+</ul>

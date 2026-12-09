@@ -1,0 +1,5 @@
+<button type="button" {{on "click" (fn this.select "a")}}>Note A</button>
+<button type="button" {{on "click" (fn this.select "b")}}>Note B</button>
+{{#each (array this.noteId) key="@identity" as |id|}}
+  <DraftEditor @initialText={{this.text}} />
+{{/each}}
