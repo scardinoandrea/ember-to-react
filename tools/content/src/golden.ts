@@ -78,7 +78,7 @@ function commonGraders(urls: string[]): Record<string, unknown>[] {
     {
       name: 'links-only-from-docs-index',
       type: 'regex',
-      pattern: `https?://(?!(?:${allowed})\\))`,
+      pattern: `(?!(?:${allowed})\\))https?://`,
       match: 'not_contains',
     },
     ...['WebFetch', 'WebSearch', 'Bash', 'Write', 'Edit'].map((tool) => ({
