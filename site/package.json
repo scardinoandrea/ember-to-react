@@ -3,7 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "typecheck": "tsc -p ."
+    "dev": "pnpm --dir .. content:build && vite",
+    "build": "pnpm --dir .. content:build && vite build && vite build --ssr src/entry-server.tsx && node scripts/prerender.ts",
+    "preview": "vite preview",
+    "typecheck": "tsc -p .",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@tanstack/react-router": "1.170.46",
