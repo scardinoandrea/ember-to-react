@@ -1,0 +1,4 @@
+<p>{{this.count}} doubled is {{this.doubled}}</p>
+<button type="button" {{on "click" this.increment}}>Add one</button>
+<input aria-label="Note" value={{this.note}} {{on "input" this.updateNote}} />
+<p>Note: {{this.note}}</p>

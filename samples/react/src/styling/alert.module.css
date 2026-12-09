@@ -1,0 +1,16 @@
+.alert {
+  padding: 1rem;
+  border-radius: 0.25rem;
+}
+
+.info {
+  background: aliceblue;
+}
+
+.warning {
+  background: lightyellow;
+}
+
+.compact {
+  padding: 0.25rem;
+}
