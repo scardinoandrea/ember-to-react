@@ -1,0 +1,5 @@
+<button type="button" {{on "mouseenter" this.preload}} {{on "focus" this.preload}} {{on "click" this.show}}>
+  Show chart
+</button>
+{{#if this.loading}}<p>Loading chart...</p>{{/if}}
+{{#if this.Chart}}<this.Chart />{{/if}}

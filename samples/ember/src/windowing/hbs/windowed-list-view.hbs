@@ -1,0 +1,5 @@
+<div style="height: 240px; overflow: auto;" {{on "scroll" this.view.onScroll}}>
+  <ul style={{this.listStyle}}>
+    {{#each this.visible as |item|}}<li style="height: 24px;">{{item}}</li>{{/each}}
+  </ul>
+</div>
