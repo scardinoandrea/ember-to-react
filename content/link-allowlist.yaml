@@ -1,0 +1,8 @@
+# External domains that docs pages and refs may link to (architecture sections 3.3 and 6.2).
+# Only https: links on these exact hosts pass `pnpm content:validate`.
+domains:
+  - react.dev
+  - guides.emberjs.com
+  - api.emberjs.com
+  - tanstack.com
+  - ember-concurrency.com

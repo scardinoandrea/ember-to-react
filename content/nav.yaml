@@ -1,0 +1,118 @@
+# Sidebar, page order and the docs overview. The only place that orders pages (architecture section 3.4).
+# Must list exactly the 67 v1 page-ids; checked by `pnpm content:validate`.
+sections:
+  - slug: start
+    title: 'Start here'
+    question: 'How different is this, really?'
+    pages:
+      - mental-model
+      - project-anatomy
+      - using-the-translator
+  - slug: templates
+    title: 'Templates → JSX'
+    question: 'Where did my `.hbs` go?'
+    pages:
+      - jsx
+      - conditionals
+      - lists
+      - helpers
+      - styling
+  - slug: components
+    title: 'Components, args & blocks'
+    question: 'How do args, actions and `{{yield}}` translate?'
+    pages:
+      - args-to-props
+      - typing
+      - events
+      - composition
+      - named-blocks
+      - contextual-components
+      - yielded-hashes
+  - slug: state
+    title: 'State & reactivity'
+    question: 'What replaces `@tracked` and getters?'
+    pages:
+      - tracked-to-usestate
+      - computed-properties
+      - lifting-state
+      - reducers
+      - controlled-components
+      - initial-state-and-reset
+      - state-reducer
+      - avoiding-updates
+  - slug: forms
+    title: 'Forms & inputs'
+    question: 'No two-way binding — now what?'
+    pages:
+      - inputs
+      - forms
+      - unique-ids
+      - optimistic-ui
+  - slug: dom
+    title: 'Modifiers, lifecycle & the DOM'
+    question: 'Where do modifiers and `willDestroy` go?'
+    pages:
+      - effects
+      - modifiers-to-refs
+      - layout-effects
+      - focus
+      - portals
+      - imperative-handles
+      - latest-ref
+  - slug: services
+    title: 'Services & shared logic'
+    question: 'What replaces `@service`?'
+    pages:
+      - context
+      - custom-hooks
+      - external-stores
+      - initializers
+  - slug: data
+    title: 'Data: Ember Data → TanStack Query'
+    question: 'Where is the store?'
+    pages:
+      - server-vs-client-state
+      - queries
+      - mutations
+      - models
+      - react-query-gaps
+      - loading-and-errors
+  - slug: routing
+    title: 'Routing: Ember Router → TanStack Router'
+    question: 'Where do `model()` and controllers go?'
+    pages:
+      - route-tree
+      - loaders
+      - route-params
+      - navigation
+      - pending-and-error
+      - controllers
+  - slug: tasks
+    title: 'Async tasks (ember-concurrency)'
+    question: 'What replaces `restartable` tasks?'
+    pages:
+      - tasks-overview
+      - concurrency-modifiers
+      - cancellation
+      - polling-and-debouncing
+      - responsive-search
+  - slug: loading
+    title: 'Loading, Suspense & errors'
+    question: 'What do I get that Ember never had?'
+    pages:
+      - suspense
+      - transitions
+      - images
+      - error-boundaries
+  - slug: performance
+    title: 'Performance'
+    question: 'Why does React re-render, and when should I care?'
+    pages:
+      - re-renders
+      - context-rerenders
+      - concurrent-rendering
+      - code-splitting
+      - expensive-calculations
+      - optimize-rendering
+      - windowing
+      - server-components-explainer
