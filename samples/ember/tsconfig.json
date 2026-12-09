@@ -1,6 +1,13 @@
 {
   "extends": "../../tsconfig.base.json",
   "compilerOptions": {
+    // golden/ inputs live outside this package; resolve their imports from here.
+    "paths": {
+      "@glint/ember-tsc/-private/dsl": [
+        "./node_modules/@glint/ember-tsc/types/-private/dsl/index.d.ts"
+      ],
+      "*": ["./node_modules/@types/*", "./node_modules/*"]
+    },
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "allowImportingTsExtensions": true,
@@ -18,5 +25,5 @@
       "@warp-drive/core-types/unstable-preview-types"
     ]
   },
-  "include": ["src", "types"]
+  "include": ["src", "types", "../../golden/**/*.gts", "../../golden/**/*.ts"]
 }
