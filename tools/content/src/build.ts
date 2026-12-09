@@ -15,7 +15,6 @@ import type {
   PageData,
   PairNode,
   SearchDocStored,
-  TocEntry,
   Variant,
   VariantGroup,
 } from '../../../site/src/lib/content-types.ts';
@@ -239,18 +238,6 @@ function compilePage(page: Page, section: string): PageData {
   const body = (page.tree.children ?? []).filter((n) => n.type !== 'yaml');
   const nodes = body.flatMap((n) => compileNode(n, file));
   const fm = page.fm;
-  const toc: TocEntry[] = [];
-  if (fm.status === 'published') {
-    if (fm.mapping.length) toc.push({ id: 'mapping', title: 'Concept mapping', depth: 2 });
-    if (nodes.some((n) => n.k === 'no11'))
-      toc.push({ id: 'why-no-1-1', title: "Why there's no 1:1 mapping", depth: 2 });
-    for (const n of nodes) {
-      if (n.k === 'h') toc.push({ id: n.id, title: plain(n.c), depth: n.depth });
-      if (n.k === 'gotchas')
-        toc.push({ id: 'gotchas', title: 'Banana peels on the path', depth: 2 });
-    }
-    toc.push({ id: 'references', title: 'References', depth: 2 });
-  }
   return {
     id: page.id,
     title: fm.title,
@@ -262,7 +249,6 @@ function compilePage(page: Page, section: string): PageData {
     mapping: fm.mapping,
     refs: fm.refs,
     body: nodes,
-    toc,
   };
 }
 

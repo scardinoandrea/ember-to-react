@@ -64,12 +64,6 @@ export interface Ref {
   url: string;
 }
 
-export interface TocEntry {
-  id: string;
-  title: string;
-  depth: 2 | 3;
-}
-
 export interface PageMeta {
   id: string;
   title: string;
@@ -84,7 +78,6 @@ export interface PageData extends PageMeta {
   mapping: MappingRow[];
   refs: { ember: Ref[]; react: Ref[] };
   body: DocNode[];
-  toc: TocEntry[];
 }
 
 export interface NavSection {
