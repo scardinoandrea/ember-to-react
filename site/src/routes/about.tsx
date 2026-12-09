@@ -23,7 +23,7 @@ function About() {
           Privacy
         </Heading>
         <ul>
-          <li>The site is static files. There is no backend, no account and no analytics.</li>
+          <li>There is nothing to sign up for, and no analytics.</li>
           <li>
             It makes no requests to other sites: fonts, search index and code are served from this
             site.
