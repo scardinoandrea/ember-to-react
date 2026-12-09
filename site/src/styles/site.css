@@ -3,7 +3,7 @@
   font-family: 'Indie Flower';
   font-style: normal;
   font-weight: 400;
-  font-display: optional;
+  font-display: swap;
   src: url(/assets/fonts/indie-flower/indie-flower-400.woff2) format('woff2');
 }
 @font-face {
