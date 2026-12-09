@@ -1,16 +1,17 @@
+import { runVerifyDeployed } from './verify-deployed.ts';
+import { runBudget } from './budget.ts';
+import { runBuild } from './build.ts';
 import { runPluginLock } from './plugin-lock.ts';
 import { runUnicodeLint } from './unicode-lint.ts';
 import { runValidate } from './validate.ts';
 
-const commands: Record<string, () => number> = {
+const commands: Record<string, () => number | Promise<number>> = {
+  build: runBuild,
   validate: runValidate,
   'unicode-lint': runUnicodeLint,
   'plugin-lock': runPluginLock,
-  budget: () => {
-    // Phase 1 implements the byte budgets of architecture §3.10 against dist/.
-    console.log('budget: SKIPPED - nothing to measure until the site build exists (Phase 1)');
-    return 0;
-  },
+  budget: runBudget,
+  'verify-deployed': runVerifyDeployed,
 };
 
 const name = process.argv[2] ?? '';
@@ -19,4 +20,4 @@ if (!command) {
   console.error(`usage: cli.ts <${Object.keys(commands).join('|')}>`);
   process.exit(2);
 }
-process.exit(command());
+process.exit(await command());
