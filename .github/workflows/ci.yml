@@ -95,6 +95,8 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # Capability lock (architecture 4.6) incl. planted-payload self-test.
       - run: pnpm plugin:lock
+      # Bundled docs-index.md must match the content (regenerate + git diff).
+      - run: pnpm index:check
 
   test:
     if: github.event_name != 'pull_request' || github.event.pull_request.user.login == 'dependabot[bot]'

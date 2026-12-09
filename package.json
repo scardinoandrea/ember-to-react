@@ -16,9 +16,10 @@
     "content:validate": "node tools/content/src/cli.ts validate",
     "unicode:lint": "node tools/content/src/cli.ts unicode-lint",
     "plugin:lock": "node tools/content/src/cli.ts plugin-lock",
+    "index:check": "pnpm content:build && git diff --exit-code -- plugin/skills/translate/references/docs-index.md",
     "budget": "node tools/content/src/cli.ts budget",
     "gha:lint": "actionlint && zizmor .github/workflows",
-    "ci:all": "pnpm lint && pnpm typecheck && pnpm content:validate && pnpm unicode:lint && pnpm plugin:lock && pnpm test",
+    "ci:all": "pnpm lint && pnpm typecheck && pnpm content:validate && pnpm unicode:lint && pnpm plugin:lock && pnpm index:check && pnpm test",
     "site:build": "pnpm --filter site build",
     "e2e": "pnpm --filter site e2e",
     "verify:deployed": "node tools/content/src/cli.ts verify-deployed"
