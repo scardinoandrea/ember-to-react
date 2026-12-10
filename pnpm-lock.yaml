@@ -235,6 +235,9 @@ importers:
       ember-data:
         specifier: 5.3.13
         version: 5.3.13(@babel/core@7.29.16(supports-color@7.2.0))(@ember/test-waiters@4.1.2)(@glint/template@1.11.1)(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0))(supports-color@7.2.0)
+      ember-modifier:
+        specifier: 4.2.2
+        version: 4.2.2(@babel/core@7.29.16(supports-color@7.2.0))(supports-color@7.2.0)
       ember-source:
         specifier: 6.12.1
         version: 6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@7.2.0)
@@ -2188,6 +2191,11 @@ packages:
   decorator-transforms@1.2.1:
     resolution: {integrity: sha512-UUtmyfdlHvYoX3VSG1w5rbvBQ2r5TX1JsE4hmKU9snleFymadA3VACjl6SRfi9YgBCSjBbfQvR1bs9PRW9yBKw==}
 
+  decorator-transforms@2.4.0:
+    resolution: {integrity: sha512-IB+0RqnJpuS7ndH4dVY5dfWTZsrCzN3avWFdjSiET0uT2U24jKywjpVEK97TflnZkZgiSRfmeqc1WfS+1CI23w==}
+    peerDependencies:
+      '@babel/core': ^7.23.0 || ^8.0.0
+
   deep-is@0.1.4:
     resolution: {integrity: sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ==}
 
@@ -2297,6 +2305,9 @@ packages:
 
   ember-estree@0.9.0:
     resolution: {integrity: sha512-CExL0d6FbbffZaQkD0+zA5PaIgle3fbpzapuLVQ+QZfI2KLalnhuof0e85Zvfy/fh8+q9liw7dqUhQX4gibMBA==}
+
+  ember-modifier@4.2.2:
+    resolution: {integrity: sha512-pPYBAGyczX0hedGWQFQOEiL9s45KS9efKxJxUQkMLjQyh+1Uef1mcmAGsdw2KmvNupITkE/nXxmVO1kZ9tt3ag==}
 
   ember-rfc176-data@0.3.18:
     resolution: {integrity: sha512-JtuLoYGSjay1W3MQAxt3eINWXNYYQliK90tLwtb8aeCuQK8zKGCRbBodVIrkcTqshULMnRuTOS6t1P7oQk3g6Q==}
@@ -6318,6 +6329,11 @@ snapshots:
     transitivePeerDependencies:
       - '@babel/core'
 
+  decorator-transforms@2.4.0(@babel/core@7.29.16(supports-color@7.2.0)):
+    dependencies:
+      '@babel/core': 7.29.16(supports-color@7.2.0)
+      babel-import-util: 3.0.1
+
   deep-is@0.1.4: {}
 
   define-data-property@1.1.4:
@@ -6475,6 +6491,16 @@ snapshots:
       '@glimmer/syntax': 0.97.0
       content-tag: 4.3.0
       oxc-parser: 0.130.0
+
+  ember-modifier@4.2.2(@babel/core@7.29.16(supports-color@7.2.0))(supports-color@7.2.0):
+    dependencies:
+      '@embroider/addon-shim': 1.11.0
+      decorator-transforms: 2.4.0(@babel/core@7.29.16(supports-color@7.2.0))
+      ember-cli-normalize-entity-name: 1.0.0(supports-color@7.2.0)
+      ember-cli-string-utils: 1.1.0
+    transitivePeerDependencies:
+      - '@babel/core'
+      - supports-color
 
   ember-rfc176-data@0.3.18: {}
 
