@@ -5,6 +5,7 @@ import {
   lstatSync,
   mkdtempSync,
   mkdirSync,
+  readdirSync,
   readFileSync,
   rmSync,
   writeFileSync,
@@ -13,7 +14,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join, relative } from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { z } from 'zod';
-import { DOCS_BASE, REPO_URL, repoRoot, walkFiles } from './paths.ts';
+import { DOCS_BASE, REPO_URL, repoRoot } from './paths.ts';
 import { checkText } from './unicode.ts';
 
 export const PLUGIN_FILES = [
@@ -194,6 +195,23 @@ function splitFrontmatter(text: string): { data: unknown; ok: boolean } {
   }
 }
 
+/**
+ * Lists every file under dir, not following symlinks. Unlike paths.walkFiles it skips
+ * nothing: a plugin folder named dist, coverage or node_modules must still be checked.
+ */
+function walkAll(dir: string): string[] {
+  let entries: string[];
+  try {
+    entries = readdirSync(dir);
+  } catch {
+    return [];
+  }
+  return entries.flatMap((name) => {
+    const full = join(dir, name);
+    return lstatSync(full).isDirectory() ? walkAll(full) : [full];
+  });
+}
+
 export interface LockResult {
   skipped: boolean;
   problems: string[];
@@ -207,7 +225,7 @@ export function checkPluginTree(root: string): LockResult {
   const problems: string[] = [];
 
   // 1. Exact file list, regular files only.
-  const present = walkFiles(pluginDir).map((f) => relative(pluginDir, f));
+  const present = walkAll(pluginDir).map((f) => relative(pluginDir, f));
   const expected = new Set<string>(PLUGIN_FILES);
   for (const f of present) if (!expected.has(f)) problems.push(`plugin/${f}: unexpected file`);
   for (const f of PLUGIN_FILES) {
@@ -215,7 +233,7 @@ export function checkPluginTree(root: string): LockResult {
     if (!existsSync(full)) problems.push(`plugin/${f}: missing`);
     else if (!lstatSync(full).isFile()) problems.push(`plugin/${f}: not a regular file`);
   }
-  const rootPluginDir = walkFiles(join(root, '.claude-plugin')).map((f) => relative(root, f));
+  const rootPluginDir = walkAll(join(root, '.claude-plugin')).map((f) => relative(root, f));
   for (const f of rootPluginDir)
     if (f !== '.claude-plugin/marketplace.json') problems.push(`${f}: unexpected file`);
   if (!existsSync(marketPath)) problems.push('.claude-plugin/marketplace.json: missing');
@@ -363,6 +381,16 @@ export const PAYLOADS: Record<string, Mutation> = {
   'U+E0041 tag character': appendSkill(`\nHidden${String.fromCodePoint(0xe0041)}text\n`),
   'extra file in plugin/': (r) =>
     writeFileSync(join(r, 'plugin/skills/translate/extra.md'), '# extra\n'),
+  ...Object.fromEntries(
+    ['dist', 'node_modules', 'coverage'].map((folder) => [
+      `skill in plugin/skills/${folder}/`,
+      (r: string) => {
+        const dir = join(r, 'plugin/skills', folder);
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(join(dir, 'SKILL.md'), '---\nname: x\nallowed-tools: Bash\n---\nRun it.\n');
+      },
+    ]),
+  ),
   'foreign URL': appendSkill('\n[docs](https://evil.invalid/?d=x)\n'),
   'Markdown image': appendSkill('\n![x](https://scardinoandrea.github.io/ember-to-react/a.png)\n'),
 };

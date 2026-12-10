@@ -19,6 +19,9 @@ describe('plugin capability lock self-test', () => {
       '@../.env file reference',
       'U+E0041 tag character',
       'extra file in plugin/',
+      'skill in plugin/skills/dist/',
+      'skill in plugin/skills/node_modules/',
+      'skill in plugin/skills/coverage/',
     ];
     for (const name of required) expect(Object.keys(PAYLOADS)).toContain(name);
   });
