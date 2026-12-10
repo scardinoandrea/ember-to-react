@@ -86,7 +86,7 @@ Both sides register one value, `betaSearch`, and set the page's `lang` at startu
 
 ## Instance initializers {#instance}
 
-Ember also has instance initializers, which run once the application instance exists and can look things up in the container. They are often used to start something that needs a service, such as a tracker. React has no application instance, so the work moves into the entry file, or into an effect in the root route's component when it needs React state or context. Because the root route renders once for the life of the app, the effect runs once as well, apart from Strict Mode's double run in development.
+Ember also has instance initializers, which run once the application instance exists and can look things up in the container. They are often used to start something that needs a service, such as a tracker. React has no application instance, so the work moves into the entry file, or into an effect in the root route's component when it needs React state or context. Because the root route renders once for the life of the app, the effect runs once as well, apart from [Strict Mode](https://react.dev/reference/react/StrictMode)'s double run in development.
 
 ## Order {#ordering}
 
