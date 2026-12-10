@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-rock.svg">
-    <img src="docs/readme/banner-paper.svg" width="960" alt="ember-to-react: learn React 19, TypeScript and TanStack from what you already know in Ember Octane, side by side.">
-  </picture>
+  <img src="docs/readme/banner-paper.svg#gh-light-mode-only" width="960" alt="ember-to-react: learn React 19, TypeScript and TanStack from what you already know in Ember Octane, side by side.">
+  <img src="docs/readme/banner-rock.svg#gh-dark-mode-only" width="960" alt="ember-to-react: learn React 19, TypeScript and TanStack from what you already know in Ember Octane, side by side.">
 </p>
 
 <p align="center">
