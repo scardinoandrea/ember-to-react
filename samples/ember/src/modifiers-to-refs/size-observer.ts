@@ -1,4 +1,3 @@
-// @ts-nocheck: ember-modifier is not an installed sample dependency, so its types cannot resolve.
 import { modifier } from 'ember-modifier';
 
 // #region show
