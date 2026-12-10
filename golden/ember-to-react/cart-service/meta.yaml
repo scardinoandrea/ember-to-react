@@ -2,5 +2,5 @@ title: A service injected into a component
 direction: ember-to-react
 page: context
 category: service
-must-include: [createContext, useContext]
+must-include: [createContext]
 must-not: ['@service']

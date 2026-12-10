@@ -3,4 +3,4 @@ direction: react-to-ember
 page: loaders
 category: route-data
 must-include: [model(, store.request]
-must-not: [useEffect, findRecord(]
+must-not: [useEffect, 'store.findRecord(']

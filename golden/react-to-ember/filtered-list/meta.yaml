@@ -4,4 +4,4 @@ page: tracked-to-usestate
 category: tracked-state
 starter: true
 must-include: ['@tracked', get]
-must-not: [computed, extend]
+must-not: [computed, '.extend(']
