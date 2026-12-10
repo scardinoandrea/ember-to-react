@@ -375,6 +375,9 @@ function clean(value: string): string {
 }
 
 /** Shortens at a word boundary to fit `max`, marking the cut with "...". */
+/** Max length of a docs-index "page › section" label; keeps the index under its 48,000-char cap. */
+const LABEL_MAX = 55;
+
 function fit(value: string, max: number): string {
   const v = clean(value);
   if (v.length <= max) return v;
@@ -405,7 +408,7 @@ export function docsIndex(data: PageData[], sectionShort: Map<string, string>, d
       return cell(out, 40, p.id);
     };
     rows.push(
-      `| ${pageUrl} | ${cell(fit(`${sec} › ${p.title}`, 70), 70, p.id)} | ${terms('ember')} | ${terms('react')} |`,
+      `| ${pageUrl} | ${cell(fit(`${sec} › ${p.title}`, LABEL_MAX), LABEL_MAX, p.id)} | ${terms('ember')} | ${terms('react')} |`,
     );
     // One row per anchor (mapping rows sharing an anchor are merged); the terms columns stay
     // empty on anchor rows because the label already reads "ember to react" (48k cap, 4.3).
@@ -417,7 +420,7 @@ export function docsIndex(data: PageData[], sectionShort: Map<string, string>, d
     }
     for (const [anchor, labels] of byAnchor)
       rows.push(
-        `| ${pageUrl}#${anchor} | ${cell(fit(`${sec} › ${labels.join(', ')}`, 70), 70, p.id)} |  |  |`,
+        `| ${pageUrl}#${anchor} | ${cell(fit(`${sec} › ${labels.join(', ')}`, LABEL_MAX), LABEL_MAX, p.id)} |  |  |`,
       );
   }
   const text = [
