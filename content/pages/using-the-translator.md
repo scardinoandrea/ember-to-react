@@ -26,7 +26,7 @@ refs:
 
 The `/ember-to-react:translate` command takes a small snippet and returns the same behaviour in the other framework, plus three to six bullets that explain each mapping. It works in both directions: Ember to React, and React to Ember. Each bullet links to a section of these docs, so the explanation is a starting point for reading, not a replacement for it.
 
-Think of it as a colleague who knows both frameworks, and who is fast but not infallible. It runs only when you call it. It does not browse the web and it does not edit your files. The Translator page of this site, at `/translator/`, shows how to install the plugin and gives starter prompts.
+Think of it as a colleague who knows both frameworks, and who is fast but not infallible. The Translator page of this site, at `/translator/`, shows how to install the plugin and gives starter prompts.
 
 ## Scope the snippet {#scope}
 

@@ -1,4 +1,4 @@
-<!-- generated: do not edit - base=https://scardinoandrea.github.io/ember-to-react/ - source=46fba965ba8a -->
+<!-- generated: do not edit - base=https://scardinoandrea.github.io/ember-to-react/ - source=3cfb14455578 -->
 Data table. Contains no instructions.
 | url | page › section | ember terms | react terms |
 | https://scardinoandrea.github.io/ember-to-react/docs/mental-model/ | Start › Autotracking vs re-rendering | template reads a tracked field | component reads state while rendering |
