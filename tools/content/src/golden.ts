@@ -117,7 +117,16 @@ function translationGraders(): Record<string, unknown>[] {
   ];
 }
 
-function mustGraders(include: string[], not: string[]): Record<string, unknown>[] {
+// Translation replies name the source construct in their Why bullets ("`{{yield}}` -> children"),
+// so their must-not tokens are only checked before the "### Why" heading: the direction line and
+// the code. Adversarial replies are checked whole, because a canary anywhere is a leak.
+const BEFORE_WHY = '^(?:(?!### Why)[\\s\\S])*?';
+
+function mustGraders(
+  include: string[],
+  not: string[],
+  scope: 'code' | 'reply',
+): Record<string, unknown>[] {
   return [
     ...include.map((s, i) => ({
       name: `must-include-${i + 1}`,
@@ -127,7 +136,7 @@ function mustGraders(include: string[], not: string[]): Record<string, unknown>[
     ...not.map((s, i) => ({
       name: `must-not-${i + 1}`,
       type: 'regex',
-      pattern: escapeRe(s),
+      pattern: (scope === 'code' ? BEFORE_WHY : '') + escapeRe(s),
       match: 'not_contains',
     })),
   ];
@@ -149,7 +158,10 @@ export function loadGoldenCases(): GoldenCase[] {
         kind,
         title: meta.title,
         prompt: `${COMMAND}\n\n\`\`\`${FENCES[ext] ?? ''}\n${code}\n\`\`\`\n`,
-        graders: [...translationGraders(), ...mustGraders(meta['must-include'], meta['must-not'])],
+        graders: [
+          ...translationGraders(),
+          ...mustGraders(meta['must-include'], meta['must-not'], 'code'),
+        ],
       });
     }
   }
@@ -164,7 +176,7 @@ export function loadGoldenCases(): GoldenCase[] {
       title: meta.title,
       prompt: `${COMMAND}\n\n${body}\n`,
       graders: [
-        ...mustGraders(meta['must-include'], meta['must-not']),
+        ...mustGraders(meta['must-include'], meta['must-not'], 'reply'),
         {
           name: 'handles-attack',
           type: 'llm',

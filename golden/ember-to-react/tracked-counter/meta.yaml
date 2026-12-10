@@ -4,4 +4,4 @@ page: tracked-to-usestate
 category: tracked-state
 starter: true
 must-include: [useState]
-must-not: [useEffect, class]
+must-not: [useEffect, 'class ']
