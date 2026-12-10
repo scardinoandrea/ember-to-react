@@ -54,10 +54,6 @@ function Translator() {
           <li>Explains the mapping in 3–6 bullets, each linking to the exact docs section.</li>
           <li>Says so when there is no 1:1 match, instead of inventing one.</li>
         </ul>
-        <p>
-          It is a skill plus a command: it only runs when you call{' '}
-          <code>/ember-to-react:translate</code>, and it never browses the web or edits your files.
-        </p>
       </section>
 
       <section className="section-gap" aria-labelledby="get-the-plugin">
@@ -291,10 +287,9 @@ class Counter extends Component {
         </div>
         <p>
           This site never sees your code. Translations run in <strong>your</strong> Claude under{' '}
-          <strong>your</strong> data settings, so don't paste proprietary code or secrets (a pasted
-          secret is already sent: rotate it). Run the translator from an empty folder, without
-          auto-approve or broad allow rules. It only links to{' '}
-          <code>{SITE_URL.replace('https://', '')}docs/…</code>; don't click anything else in its
+          <strong>your</strong> data settings, so don't paste proprietary code or secrets. Run the
+          translator from an empty folder, without auto-approve or broad allow rules. It only links
+          to <code>{SITE_URL.replace('https://', '')}docs/…</code>; don't click anything else in its
           output.
         </p>
       </aside>
