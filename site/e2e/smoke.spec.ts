@@ -49,15 +49,20 @@ test('every route loads without CSP violations, errors or foreign requests', asy
   expect(watch.served.foreign).toEqual([]);
 });
 
-test('footer has its four lines in order @smoke', async ({ page, watch }) => {
+test('footer has its lines in order @smoke', async ({ page, watch }) => {
   await page.goto(`${SITE}docs/queries/`);
   const lines = page.locator('.site-footer .f-line');
   await expect(lines).toHaveText([
-    'ember-to-react · not affiliated with the Ember or React projects',
+    'ember-to-react',
     'About & privacy',
     'Found a mistake? Let me know!',
     'Made with love by Andrea 🌻',
+    '',
   ]);
+  await expect(page.getByRole('link', { name: 'Source on GitHub' })).toHaveAttribute(
+    'href',
+    'https://github.com/scardinoandrea/ember-to-react',
+  );
   const href = await page.getByRole('link', { name: 'Let me know!' }).getAttribute('href');
   expect(href).toContain('page=queries');
   expect(watch.csp).toEqual([]);
