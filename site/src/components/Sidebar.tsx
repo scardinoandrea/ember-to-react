@@ -1,6 +1,6 @@
 import { Link, useRouterState } from '@tanstack/react-router';
 import { useState } from 'react';
-import { manifest } from '../lib/content';
+import { docSections, manifest, referencePageIds } from '../lib/content';
 import { ChevronIcon } from './Icons';
 import { StrengthSymbol } from './Stamp';
 import { Ticked } from './MappingTable';
@@ -16,7 +16,7 @@ export function Sidebar({ idPrefix = 'sb' }: { idPrefix?: string }) {
   return (
     <nav className="sidebar" aria-label="Docs sections">
       <ul className="sb-groups">
-        {manifest.sections.map((s) => {
+        {docSections.map((s) => {
           const listId = `${idPrefix}-${s.slug}`;
           const expanded = isOpen(s.slug);
           return (
@@ -57,6 +57,23 @@ export function Sidebar({ idPrefix = 'sb' }: { idPrefix?: string }) {
         <li className="sb-group sb-reference">
           <p className="sb-ref-title">Reference</p>
           <ul className="sb-list">
+            {referencePageIds.map((id) => {
+              const p = manifest.pages[id];
+              if (!p) return null;
+              return (
+                <li key={id}>
+                  <Link
+                    to="/docs/$pageId/"
+                    params={{ pageId: id }}
+                    aria-current={id === currentId ? 'page' : undefined}
+                  >
+                    <span className="sb-title">
+                      <Ticked text={p.title} />
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
             <li>
               <Link to="/examples/" activeProps={{ 'aria-current': 'page' }}>
                 <span className="sb-title">Examples</span>

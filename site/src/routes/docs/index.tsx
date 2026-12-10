@@ -2,7 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router';
 import { DocLayout } from '../../components/DocPage';
 import { Ticked } from '../../components/MappingTable';
 import { Stamp } from '../../components/Stamp';
-import { manifest } from '../../lib/content';
+import { docSections, manifest } from '../../lib/content';
 import { useTitle } from '../../lib/use-title';
 
 function DocsOverview() {
@@ -13,10 +13,10 @@ function DocsOverview() {
         <p className="label">Docs</p>
         <h1 id="docs-h1">Every Ember idea, and where it went</h1>
         <p className="summary">
-          {manifest.sections.length} sections, ordered the way a port usually goes. Each page says
-          up front whether the match is direct, partial or missing.
+          {docSections.length} sections, ordered the way a port usually goes. Each page says up
+          front whether the match is direct, partial or missing.
         </p>
-        {manifest.sections.map((s) => (
+        {docSections.map((s) => (
           <section key={s.slug} className="section-gap ov-section" aria-labelledby={`s-${s.slug}`}>
             <h2 id={`s-${s.slug}`} tabIndex={-1}>
               <Ticked text={s.title} />

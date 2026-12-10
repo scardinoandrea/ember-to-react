@@ -1,11 +1,11 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { TitleBar } from '../components/Window';
-import { manifest, orderedPageIds, pluginVersionLabel } from '../lib/content';
+import { docPageIds, docSections, pluginVersionLabel } from '../lib/content';
 import { useTitle } from '../lib/use-title';
 
 function Home() {
   useTitle();
-  const sections = manifest.sections;
+  const sections = docSections;
   return (
     <div className="home">
       <div className="hero">
@@ -31,7 +31,7 @@ function Home() {
       <div className="entry-grid">
         <article className="window entry sketch" aria-labelledby="e-docs">
           <TitleBar
-            title={`docs/ · ${sections.length} sections · ${orderedPageIds.length} pages`}
+            title={`docs/ · ${sections.length} sections · ${docPageIds.length} pages`}
             tone="sage"
           />
           <div className="body">

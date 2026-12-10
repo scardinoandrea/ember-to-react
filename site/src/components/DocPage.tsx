@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import type { ReactNode } from 'react';
 import type { PageData } from '../lib/content-types';
-import { neighbours, sectionOf } from '../lib/content';
+import { neighbours, REFERENCE_SLUG, sectionOf } from '../lib/content';
 import { useTitle } from '../lib/use-title';
 import { Heading } from './Anchor';
 import { renderNodes } from './DocBody';
@@ -33,11 +33,14 @@ export function DocPage({ page }: { page: PageData }) {
       <article className="sheet margin doc" aria-labelledby="doc-h1">
         <p className="crumb">
           <Link to="/docs/">Docs</Link> <span aria-hidden="true">›</span>{' '}
-          {section && (
-            <Link to="/docs/" hash={`s-${section.slug}`}>
+          {section &&
+            (section.slug === REFERENCE_SLUG ? (
               <Ticked text={section.title} />
-            </Link>
-          )}
+            ) : (
+              <Link to="/docs/" hash={`s-${section.slug}`}>
+                <Ticked text={section.title} />
+              </Link>
+            ))}
         </p>
         <h1 id="doc-h1">
           <Ticked text={page.title} />

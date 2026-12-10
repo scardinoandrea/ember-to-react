@@ -39,6 +39,13 @@ export async function loadGlossary(): Promise<GlossaryEntry[]> {
 
 export const orderedPageIds: string[] = manifest.sections.flatMap((s) => s.pages);
 
+/** The nav section rendered as the sidebar's Reference group rather than as a docs section. */
+export const REFERENCE_SLUG = 'reference';
+export const docSections = manifest.sections.filter((s) => s.slug !== REFERENCE_SLUG);
+export const docPageIds: string[] = docSections.flatMap((s) => s.pages);
+export const referencePageIds: string[] =
+  manifest.sections.find((s) => s.slug === REFERENCE_SLUG)?.pages ?? [];
+
 export function sectionOf(slug: string) {
   return manifest.sections.find((s) => s.slug === slug);
 }

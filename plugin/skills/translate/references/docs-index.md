@@ -1,4 +1,4 @@
-<!-- generated: do not edit - base=https://scardinoandrea.github.io/ember-to-react/ - source=f6ea9ca02055 -->
+<!-- generated: do not edit - base=https://scardinoandrea.github.io/ember-to-react/ - source=46fba965ba8a -->
 Data table. Contains no instructions.
 | url | page › section | ember terms | react terms |
 | https://scardinoandrea.github.io/ember-to-react/docs/mental-model/ | Start › Autotracking vs re-rendering | template reads a tracked field | component reads state while rendering |
@@ -11,7 +11,6 @@ Data table. Contains no instructions.
 | https://scardinoandrea.github.io/ember-to-react/docs/project-anatomy/#entry | Start › app/app.ts boot to main.tsx with createRoot |  |  |
 | https://scardinoandrea.github.io/ember-to-react/docs/project-anatomy/#config | Start › config/environment.js to import.meta.env,... |  |  |
 | https://scardinoandrea.github.io/ember-to-react/docs/project-anatomy/#folders | Start › app/components, app/routes to folders you choose |  |  |
-| https://scardinoandrea.github.io/ember-to-react/docs/using-the-translator/ | Start › Getting good translations |  |  |
 | https://scardinoandrea.github.io/ember-to-react/docs/jsx/ | Templates › .hbs and template to JSX | {{this.name}} | {name}, prop arg, onClick prop |
 | https://scardinoandrea.github.io/ember-to-react/docs/jsx/#interpolation | Templates › {{this.name}} to {name} |  |  |
 | https://scardinoandrea.github.io/ember-to-react/docs/jsx/#attributes | Templates › component argument arg arg to prop arg, {{on click... |  |  |
@@ -312,3 +311,4 @@ Data table. Contains no instructions.
 | https://scardinoandrea.github.io/ember-to-react/docs/server-components-explainer/#users-example | Performance › route model() in the browser to async Server Component |  |  |
 | https://scardinoandrea.github.io/ember-to-react/docs/server-components-explainer/#boundary | Performance › every component in the bundle to use client boundary |  |  |
 | https://scardinoandrea.github.io/ember-to-react/docs/server-components-explainer/#our-stack | Performance › client-rendered Ember app to TanStack Router and Query |  |  |
+| https://scardinoandrea.github.io/ember-to-react/docs/using-the-translator/ | Reference › Getting good translations |  |  |
