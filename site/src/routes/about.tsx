@@ -32,10 +32,7 @@ function About() {
             It never receives your code. The <Link to="/translator/">translator</Link> runs in your
             own Claude, under your own data settings.
           </li>
-          <li>
-            Don't paste proprietary code or secrets into any AI tool. If you pasted a secret, it is
-            already sent: rotate it.
-          </li>
+          <li>Don't paste proprietary code or secrets into any AI tool.</li>
           <li>
             Your theme and Ember syntax choice are kept in this browser's local storage. Clear site
             data to remove them.
