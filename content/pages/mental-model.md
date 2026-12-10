@@ -67,7 +67,7 @@ A React component has no such split. The function holds both the logic and the m
 
 ## The body runs on every render {#rerun}
 
-A Glimmer class body runs once, when the component is created. A React function body runs on every render, and in development Strict Mode runs it twice to expose impure code. A setter call does not change the variable you already hold. It asks React for a new render, which sees the new value (see [`@tracked` → `useState`](doc:tracked-to-usestate)).
+A Glimmer class body runs once, when the component is created. A React function body runs on every render, and in development [Strict Mode](https://react.dev/reference/react/StrictMode) runs it twice to expose impure code. A setter call does not change the variable you already hold. It asks React for a new render, which sees the new value (see [`@tracked` → `useState`](doc:tracked-to-usestate)).
 
 This is why work that belongs to "once on creation" moves out of the body: into an initial state value, an event handler, or an [effect](doc:effects).
 

@@ -79,7 +79,7 @@ That is the real difference. You do not ask "was this the first render?" You ask
 
 ## Running once {#run-once}
 
-`useEffect(fn, [])` is the nearest thing to "run on insert and clean up on destroy". In development, React's Strict Mode mounts, unmounts and mounts every component once to prove the cleanup works. Ember has nothing like it, so the first time you see a "double effect" it looks like a bug. It is a test of your cleanup.
+`useEffect(fn, [])` is the nearest thing to "run on insert and clean up on destroy". In development, React's [Strict Mode](https://react.dev/reference/react/StrictMode) mounts, unmounts and mounts every component once to prove the cleanup works. Ember has nothing like it, so the first time you see a "double effect" it looks like a bug. It is a test of your cleanup.
 
 ## Where each Ember moment went {#moments}
 

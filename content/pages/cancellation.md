@@ -79,7 +79,7 @@ Your own code is different. If you wrap `fetch` in a `try`/`catch` inside the `q
 
 Anything that is not server data, such as a listener, a timer or a subscription, needs a way to stop. In Ember you register a destructor on the owner. In React the effect returns a function, and React calls it when the component unmounts or before the effect runs again.
 
-The cleanup must undo exactly what the setup did. In development, React Strict Mode runs setup, cleanup and setup again on mount to expose a missing cleanup.
+The cleanup must undo exactly what the setup did. In development, React [Strict Mode](https://react.dev/reference/react/StrictMode) runs setup, cleanup and setup again on mount to expose a missing cleanup.
 
 ## Code {#code}
 

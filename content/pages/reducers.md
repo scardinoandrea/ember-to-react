@@ -93,7 +93,7 @@ An Ember class on the left, a reducer module on the right. Same four transitions
 
 :::gotchas
 
-1. **Mutating state in a case, as `state.count++`** — React compares by reference and may skip the render. Strict Mode also runs reducers twice in development to expose this. Return a new object.
+1. **Mutating state in a case, as `state.count++`** — React compares by reference and may skip the render. [Strict Mode](https://react.dev/reference/react/StrictMode) also runs reducers twice in development to expose this. Return a new object.
 2. **Doing side effects in the reducer, such as a fetch or an id from `Math.random()`** — the double run duplicates them. Compute in the event handler and put the result in the action.
 3. **Reaching for `useReducer` for one independent value** — `useState` is shorter. Switch when several fields change together.
 4. **Dispatching during render** — it triggers another render and loops. Dispatch from event handlers.

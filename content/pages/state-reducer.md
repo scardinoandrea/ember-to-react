@@ -89,7 +89,7 @@ The Ember version reaches the same behaviour, but only because the rule is a yes
 
 1. **Handling only your special action and returning nothing else** — the toggle loses its normal behaviour. Call the default reducer for every other case.
 2. **Returning a copy to mean "no change"** — it still re-renders. Return the same `state` object to ignore an action.
-3. **Putting side effects in the custom reducer** — Strict Mode runs reducers twice in development. Keep them pure, as in [reducers](doc:reducers).
+3. **Putting side effects in the custom reducer** — [Strict Mode](https://react.dev/reference/react/StrictMode) runs reducers twice in development. Keep them pure, as in [reducers](doc:reducers).
 4. **Exposing every internal action** — action names become public API. Export a small, documented set.
 5. **Using the pattern in app code you own** — a prop or callback is clearer. Save it for components that others configure.
    :::
