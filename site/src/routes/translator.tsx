@@ -33,7 +33,12 @@ function Translator() {
       </p>
       <p className="summary">
         The ember-to-react plugin teaches Claude to translate Ember Octane ⇄ React 19 snippets and
-        to explain each mapping in 3–6 bullets, each linking to a section of these docs.
+        to explain each mapping in 3–6 bullets, each linking to a section of these docs. A few
+        habits{' '}
+        <Link to="/docs/$pageId/" params={{ pageId: 'using-the-translator' }}>
+          get better results
+        </Link>
+        .
       </p>
 
       <section className="section-gap" aria-labelledby="what-it-does">

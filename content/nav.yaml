@@ -7,7 +7,6 @@ sections:
     pages:
       - mental-model
       - project-anatomy
-      - using-the-translator
   - slug: templates
     title: 'Templates → JSX'
     question: 'Where did my `.hbs` go?'
@@ -116,3 +115,9 @@ sections:
       - optimize-rendering
       - windowing
       - server-components-explainer
+  # Shown in the sidebar's Reference group (with Examples and Glossary), not as a docs section.
+  - slug: reference
+    title: 'Reference'
+    question: 'How do I get good results from the translator?'
+    pages:
+      - using-the-translator
