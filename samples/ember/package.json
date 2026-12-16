@@ -10,7 +10,7 @@
     "@ember-data/legacy-compat": "5.3.13",
     "@ember-data/model": "5.3.13",
     "@ember-data/request": "5.3.13",
-    "@ember-data/store": "5.3.13",
+    "@ember-data/store": "5.9.1",
     "@glimmer/component": "2.2.1",
     "@glimmer/syntax": "0.97.0",
     "@glint/ember-tsc": "1.14.3",
