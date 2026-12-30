@@ -185,8 +185,8 @@ importers:
         specifier: 17.15.0
         version: 17.15.0
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.3
+        version: 3.10.3
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -3393,8 +3393,8 @@ packages:
     engines: {node: '>=10.13.0'}
     hasBin: true
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -5523,7 +5523,7 @@ snapshots:
       '@tanstack/virtual-file-routes': 1.162.0
       jiti: 2.7.0
       magic-string: 0.30.21
-      prettier: 3.10.1
+      prettier: 3.10.3
       zod: 4.6.7
     transitivePeerDependencies:
       - supports-color
@@ -7944,7 +7944,7 @@ snapshots:
 
   prettier@2.8.8: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.3: {}
 
   pretty-format@27.5.1:
     dependencies:
